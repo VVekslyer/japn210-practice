@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1b1e1f">
+  <title>JAPN 210 — Practice Quiz</title>
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to quiz</a>
+  <aside class="global-nav" aria-label="Course practice navigation">
+    <div class="course-mark">JAPN<span>210</span></div>
+    <a href="#top" class="global-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM7 9h10M7 13h7"/></svg><span>Course</span></a>
+    <a href="#main" class="global-item active"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg><span>Quizzes</span></a>
+    <button id="theme" class="global-item" type="button" aria-label="Switch light or dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg><span>Theme</span></button>
+  </aside>
+  <div class="workspace" id="top">
+    <header class="breadcrumb"><span class="hamburger" aria-hidden="true">☰</span><a href="#top">JAPN 210</a><span>›</span><a href="#main">Quizzes</a><span>›</span><span>Practice Exam L21–23</span><button type="button" id="restart-top" class="primary restart-top">New randomized quiz</button></header>
+    <div class="layout">
+      <nav class="course-nav" aria-label="Course menu"><div class="term">Japanese · Practice</div><a href="#top">Home</a><a href="#main" class="selected">Quizzes</a><a href="#summary" id="grades-link">Grades</a><span>Genki II</span></nav>
+      <main id="main">
+        <div class="quiz-heading"><h1>JAPN 210 Practice Exam</h1><p class="subtle">Lessons 21–23 ・ Unofficial practice</p></div>
+        <div class="details" id="details"><span><strong>Points</strong> 48</span><span><strong>Questions</strong> 6</span><span><strong>Time Limit</strong> None</span></div>
+        <div id="instructions" class="instructions"><h2>Quiz Instructions</h2><p>Complete all six sections. Select the most appropriate answer in each dropdown and type the missing particles or conjugated forms in Japanese. For the final question, translate the English sentence using the grammar provided.</p><p class="subtle">Answers are saved on this device. Furigana is displayed throughout. Results appear after you submit.</p></div>
+        <div id="summary" class="summary" hidden></div>
+        <div id="questions"><p role="status">Loading practice quiz…</p></div>
+        <footer class="submit-bar" id="submit-bar"><span id="save-status" role="status">Quiz saved</span><button id="submit" class="primary" type="button">Submit Quiz</button></footer>
+        <div class="confirm" id="confirm" hidden><p id="confirm-text"></p><button type="button" id="cancel-submit">Keep working</button><button class="primary" type="button" id="confirm-submit">Submit Quiz</button></div>
+        <p class="disclaimer">Independent study tool. Not affiliated with SFU, Canvas or the Genki publisher.</p>
+      </main>
+      <aside class="quiz-nav" aria-label="Quiz navigation"><div class="sticky"><h2>Questions</h2><ol id="navigator"></ol><div class="side-details"><div>Time Elapsed:</div><strong id="elapsed">00:00</strong><div class="progress" role="progressbar" aria-label="Answers completed" aria-valuemin="0" aria-valuemax="46" aria-valuenow="0"><i></i></div><div id="completion">0 of 46 answered</div><p class="subtle">No time limit</p></div><button type="button" class="restart" id="restart">New randomized quiz</button></div></aside>
+    </div>
+  </div>
+  <noscript>This practice exam needs JavaScript enabled.</noscript>
+</body>
+</html>

@@ -1,0 +1,6829 @@
+[
+  {
+    "id": "particle-001",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{世話|せわ}をする",
+    "prompt": "{友達|ともだち}が{留守|るす}の{間|あいだ}、ねこ___{世話|せわ}をしなければならない。",
+    "answers": [
+      "の"
+    ],
+    "explanation": "The person or animal being cared for is marked with の."
+  },
+  {
+    "id": "particle-002",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{世話|せわ}をする",
+    "prompt": "{両親|りょうしん}が{旅行|りょこう}している{間|あいだ}、{弟|おとうと}___{世話|せわ}をした。",
+    "answers": [
+      "の"
+    ],
+    "explanation": "The person or animal being cared for is marked with の."
+  },
+  {
+    "id": "particle-003",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{世話|せわ}をする",
+    "prompt": "{赤|あか}ちゃん___{世話|せわ}をするのは{大変|たいへん}だ。",
+    "answers": [
+      "の"
+    ],
+    "explanation": "The person or animal being cared for is marked with の."
+  },
+  {
+    "id": "particle-004",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{世話|せわ}をする",
+    "prompt": "{犬|いぬ}___{世話|せわ}をさせられて、{出|で}かけられなかった。",
+    "answers": [
+      "の"
+    ],
+    "explanation": "The person or animal being cared for is marked with の."
+  },
+  {
+    "id": "particle-005",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{世話|せわ}をする",
+    "prompt": "{子供|こども}___{世話|せわ}をしてくれる{人|ひと}がいない。",
+    "answers": [
+      "の"
+    ],
+    "explanation": "The person or animal being cared for is marked with の."
+  },
+  {
+    "id": "particle-006",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "お{世話|せわ}になる",
+    "prompt": "{留学|りゅうがく}している{間|あいだ}、ホストファミリー___お{世話|せわ}になりました。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Mark the person who takes care of you with に."
+  },
+  {
+    "id": "particle-007",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "お{世話|せわ}になる",
+    "prompt": "{日本|にほん}にいたころ、{先生|せんせい}___ずいぶんお{世話|せわ}になった。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Mark the person who takes care of you with に."
+  },
+  {
+    "id": "particle-008",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "お{世話|せわ}になる",
+    "prompt": "{両親|りょうしん}___お{世話|せわ}になってばかりはいられない。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Mark the person who takes care of you with に."
+  },
+  {
+    "id": "particle-009",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "お{世話|せわ}になる",
+    "prompt": "この{会社|かいしゃ}では、{同僚|どうりょう}___お{世話|せわ}になっています。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Mark the person who takes care of you with に."
+  },
+  {
+    "id": "particle-010",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "お{世話|せわ}になる",
+    "prompt": "{旅行|りょこう}の{間|あいだ}、{友達|ともだち}の{家族|かぞく}___お{世話|せわ}になった。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Mark the person who takes care of you with に."
+  },
+  {
+    "id": "particle-011",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{同情|どうじょう}・がっかり",
+    "prompt": "{泣|な}いている{彼|かれ}___{同情|どうじょう}して、{手伝|てつだ}ってあげた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{同情|どうじょう}する and がっかりする take に for the target/cause."
+  },
+  {
+    "id": "particle-012",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{同情|どうじょう}・がっかり",
+    "prompt": "テストの{結果|けっか}___がっかりして、{何|なに}もしたくない。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{同情|どうじょう}する and がっかりする take に for the target/cause."
+  },
+  {
+    "id": "particle-013",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{同情|どうじょう}・がっかり",
+    "prompt": "どろぼうにお{金|かね}を{盗|ぬす}まれた{友達|ともだち}___{同情|どうじょう}した。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{同情|どうじょう}する and がっかりする take に for the target/cause."
+  },
+  {
+    "id": "particle-014",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{同情|どうじょう}・がっかり",
+    "prompt": "{試合|しあい}の{結果|けっか}___がっかりしたけど、{練習|れんしゅう}を{続|つづ}ける。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{同情|どうじょう}する and がっかりする take に for the target/cause."
+  },
+  {
+    "id": "particle-015",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{同情|どうじょう}・がっかり",
+    "prompt": "{両親|りょうしん}に{怒|おこ}られた{妹|いもうと}___{同情|どうじょう}した。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{同情|どうじょう}する and がっかりする take に for the target/cause."
+  },
+  {
+    "id": "particle-016",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{我慢|がまん}する",
+    "prompt": "ゲームをしたかったけど、それ___{我慢|がまん}して{勉強|べんきょう}した。",
+    "answers": [
+      "を"
+    ],
+    "explanation": "Mark what you endure or refrain from with を."
+  },
+  {
+    "id": "particle-017",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{我慢|がまん}する",
+    "prompt": "おなかがすいていたのに、{昼|ひる}ご{飯|はん}___{我慢|がまん}させられた。",
+    "answers": [
+      "を"
+    ],
+    "explanation": "Mark what you endure or refrain from with を."
+  },
+  {
+    "id": "particle-018",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{我慢|がまん}する",
+    "prompt": "お{金|かね}を{貯|た}めるために、{旅行|りょこう}___{我慢|がまん}することにした。",
+    "answers": [
+      "を"
+    ],
+    "explanation": "Mark what you endure or refrain from with を."
+  },
+  {
+    "id": "particle-019",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{我慢|がまん}する",
+    "prompt": "{子供|こども}のころ、よくお{菓子|かし}___{我慢|がまん}させられた。",
+    "answers": [
+      "を"
+    ],
+    "explanation": "Mark what you endure or refrain from with を."
+  },
+  {
+    "id": "particle-020",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{我慢|がまん}する",
+    "prompt": "{試験|しけん}が{終|お}わるまで、{遊|あそ}びに{行|い}くの___{我慢|がまん}する。",
+    "answers": [
+      "を"
+    ],
+    "explanation": "Mark what you endure or refrain from with を."
+  },
+  {
+    "id": "particle-021",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "なくなる・やむ",
+    "prompt": "{机|つくえ}の{上|うえ}に{置|お}いてあったスマホ___なくなってしまった。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "The thing that disappears or stops is the subject: が."
+  },
+  {
+    "id": "particle-022",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "なくなる・やむ",
+    "prompt": "{雨|あめ}___やんだら、{犬|いぬ}の{散歩|さんぽ}に{行|い}こう。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "The thing that disappears or stops is the subject: が."
+  },
+  {
+    "id": "particle-023",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "なくなる・やむ",
+    "prompt": "{留守|るす}の{間|あいだ}に、お{金|かね}___なくなった。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "The thing that disappears or stops is the subject: が."
+  },
+  {
+    "id": "particle-024",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "なくなる・やむ",
+    "prompt": "{飼|か}っていたねこ___いなくなって、{心配|しんぱい}している。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "The thing that disappears or stops is the subject: が."
+  },
+  {
+    "id": "particle-025",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "なくなる・やむ",
+    "prompt": "{会議|かいぎ}の{間|あいだ}に、かばん___なくなってしまった。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "The thing that disappears or stops is the subject: が."
+  },
+  {
+    "id": "particle-026",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{気|き}に{入|い}る",
+    "prompt": "この{町|まち}___{気|き}に{入|い}っているので、ずっと{住|す}みたい。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "{気|き}に{入|い}る can take が or を for the thing liked."
+  },
+  {
+    "id": "particle-027",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{気|き}に{入|い}る",
+    "prompt": "{友達|ともだち}にもらったプレゼント___{気|き}に{入|い}った。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "{気|き}に{入|い}る can take が or を for the thing liked."
+  },
+  {
+    "id": "particle-028",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{気|き}に{入|い}る",
+    "prompt": "{新|あたら}しい{仕事|しごと}___{気|き}に{入|い}っているようだ。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "{気|き}に{入|い}る can take が or を for the thing liked."
+  },
+  {
+    "id": "particle-029",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{気|き}に{入|い}る",
+    "prompt": "{日本|にほん}で{買|か}った{服|ふく}___{気|き}に{入|い}っている。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "{気|き}に{入|い}る can take が or を for the thing liked."
+  },
+  {
+    "id": "particle-030",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{気|き}に{入|い}る",
+    "prompt": "この{店|みせ}のケーキ___{気|き}に{入|い}ったので、また{来|き}たい。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "{気|き}に{入|い}る can take が or を for the thing liked."
+  },
+  {
+    "id": "particle-031",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{顔|かお}をする",
+    "prompt": "どうしてそんな{悲|かな}しそうな{顔|かお}___しているの？",
+    "answers": [
+      "を"
+    ],
+    "explanation": "A facial expression is marked with を in ～{顔|かお}をする."
+  },
+  {
+    "id": "particle-032",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{顔|かお}をする",
+    "prompt": "{彼|かれ}は{何|なに}も{知|し}らないような{顔|かお}___していた。",
+    "answers": [
+      "を"
+    ],
+    "explanation": "A facial expression is marked with を in ～{顔|かお}をする."
+  },
+  {
+    "id": "particle-033",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{顔|かお}をする",
+    "prompt": "{試験|しけん}が{終|お}わって、みんな{楽|たの}しそうな{顔|かお}___している。",
+    "answers": [
+      "を"
+    ],
+    "explanation": "A facial expression is marked with を in ～{顔|かお}をする."
+  },
+  {
+    "id": "particle-034",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{顔|かお}をする",
+    "prompt": "{怒|おこ}ったような{顔|かお}___しないでください。",
+    "answers": [
+      "を"
+    ],
+    "explanation": "A facial expression is marked with を in ～{顔|かお}をする."
+  },
+  {
+    "id": "particle-035",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{顔|かお}をする",
+    "prompt": "{彼女|かのじょ}は{心配|しんぱい}そうな{顔|かお}___していた。",
+    "answers": [
+      "を"
+    ],
+    "explanation": "A facial expression is marked with を in ～{顔|かお}をする."
+  },
+  {
+    "id": "particle-036",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{違|ちが}う・{離|はな}れる",
+    "prompt": "{妹|いもうと}___{違|ちが}って、{私|わたし}は{辛|から}い{物|もの}が{好|す}きだ。",
+    "answers": [
+      "と"
+    ],
+    "explanation": "{違|ちが}う uses と for a comparison."
+  },
+  {
+    "id": "particle-037",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{違|ちが}う・{離|はな}れる",
+    "prompt": "{日本|にほん}の{教育|きょういく}はカナダの{教育|きょういく}___{違|ちが}う。",
+    "answers": [
+      "と"
+    ],
+    "explanation": "{違|ちが}う uses と for a comparison."
+  },
+  {
+    "id": "particle-038",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{違|ちが}う・{離|はな}れる",
+    "prompt": "この{答|こた}えは{先生|せんせい}の{答|こた}え___{違|ちが}っています。",
+    "answers": [
+      "と"
+    ],
+    "explanation": "{違|ちが}う uses と for a comparison."
+  },
+  {
+    "id": "particle-039",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{違|ちが}う・{離|はな}れる",
+    "prompt": "{昔|むかし}___{違|ちが}って、{今|いま}はスマホで{連絡|れんらく}できる。",
+    "answers": [
+      "と"
+    ],
+    "explanation": "{違|ちが}う uses と for a comparison."
+  },
+  {
+    "id": "particle-040",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{違|ちが}う・{離|はな}れる",
+    "prompt": "となりの{人|ひと}___{少|すこ}し{離|はな}れて{座|すわ}ってください。カンニングしやすくなりますから。",
+    "answers": [
+      "と",
+      "から"
+    ],
+    "explanation": "The point of separation can be marked with と or から."
+  },
+  {
+    "id": "particle-041",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{間|ま}に{合|あ}う",
+    "prompt": "{急|いそ}がないと、{終電|しゅうでん}___{間|ま}に{合|あ}わないよ。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The event or deadline you make it in time for is marked に."
+  },
+  {
+    "id": "particle-042",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{間|ま}に{合|あ}う",
+    "prompt": "{会議|かいぎ}___{間|ま}に{合|あ}うように、{早|はや}く{出|で}かけた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The event or deadline you make it in time for is marked に."
+  },
+  {
+    "id": "particle-043",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{間|ま}に{合|あ}う",
+    "prompt": "{走|はし}っても、クラス___{間|ま}に{合|あ}わなかった。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The event or deadline you make it in time for is marked に."
+  },
+  {
+    "id": "particle-044",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{間|ま}に{合|あ}う",
+    "prompt": "タクシーに{乗|の}れば、{試験|しけん}___{間|ま}に{合|あ}うかもしれない。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The event or deadline you make it in time for is marked に."
+  },
+  {
+    "id": "particle-045",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{間|ま}に{合|あ}う",
+    "prompt": "{準備|じゅんび}に{時間|じかん}がかかって、{約束|やくそく}の{時間|じかん}___{間|ま}に{合|あ}わなかった。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The event or deadline you make it in time for is marked に."
+  },
+  {
+    "id": "particle-046",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{翻訳|ほんやく}する",
+    "prompt": "この{手紙|てがみ}を{英語|えいご}___ほんやくしていただけませんか。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The target language of a translation is marked に."
+  },
+  {
+    "id": "particle-047",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{翻訳|ほんやく}する",
+    "prompt": "{日本語|にほんご}の{書類|しょるい}を{中国語|ちゅうごくご}___ほんやくしたい。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The target language of a translation is marked に."
+  },
+  {
+    "id": "particle-048",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{翻訳|ほんやく}する",
+    "prompt": "{先生|せんせい}にこの{文|ぶん}を{日本語|にほんご}___ほんやくさせられた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The target language of a translation is marked に."
+  },
+  {
+    "id": "particle-049",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{翻訳|ほんやく}する",
+    "prompt": "このメッセージを{英語|えいご}___ほんやくすれば、{彼|かれ}も{分|わ}かる。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The target language of a translation is marked に."
+  },
+  {
+    "id": "particle-050",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{翻訳|ほんやく}する",
+    "prompt": "{日本語|にほんご}を{韓国語|かんこくご}___ほんやくするのは{難|むずか}しい。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The target language of a translation is marked に."
+  },
+  {
+    "id": "particle-051",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{気|き}がつく",
+    "prompt": "かばんがないこと___{気|き}がついたのは{駅|えき}に{着|つ}いてからだ。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The thing you notice is marked に."
+  },
+  {
+    "id": "particle-052",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{気|き}がつく",
+    "prompt": "{自分|じぶん}の{間違|まちが}い___やっと{気|き}がついた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The thing you notice is marked に."
+  },
+  {
+    "id": "particle-053",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{気|き}がつく",
+    "prompt": "{寝|ね}ている{間|あいだ}に{雨|あめ}がやんだこと___{気|き}がつかなかった。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The thing you notice is marked に."
+  },
+  {
+    "id": "particle-054",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{気|き}がつく",
+    "prompt": "{彼|かれ}がいないこと___{気|き}がついて、{連絡|れんらく}した。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The thing you notice is marked に."
+  },
+  {
+    "id": "particle-055",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{気|き}がつく",
+    "prompt": "{机|つくえ}の{上|うえ}の{手紙|てがみ}___{気|き}がつきましたか。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The thing you notice is marked に."
+  },
+  {
+    "id": "particle-056",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{連絡|れんらく}する",
+    "prompt": "{終電|しゅうでん}に{間|ま}に{合|あ}わないので、{両親|りょうしん}___{連絡|れんらく}した。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you contact is marked に."
+  },
+  {
+    "id": "particle-057",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{連絡|れんらく}する",
+    "prompt": "{会議|かいぎ}が{終|お}わるまで、{私|わたし}___{連絡|れんらく}しないでください。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you contact is marked に."
+  },
+  {
+    "id": "particle-058",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{連絡|れんらく}する",
+    "prompt": "{同僚|どうりょう}___{連絡|れんらく}しても、{返事|へんじ}が{来|こ}なかった。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you contact is marked に."
+  },
+  {
+    "id": "particle-059",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{連絡|れんらく}する",
+    "prompt": "どろぼうに{入|はい}られたら、すぐ{警察|けいさつ}___{連絡|れんらく}しなさい。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you contact is marked に."
+  },
+  {
+    "id": "particle-060",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{連絡|れんらく}する",
+    "prompt": "{日本|にほん}に{着|つ}いたら、ホストファミリー___{連絡|れんらく}することにしている。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you contact is marked に."
+  },
+  {
+    "id": "particle-061",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み}",
+    "prompt": "{電車|でんしゃ}の{中|なか}で、{知|し}らない{人|ひと}___{足|あし}を{踏|ふ}まれた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The agent in these passive sentences is marked に (から also possible for praise)."
+  },
+  {
+    "id": "particle-062",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み}",
+    "prompt": "{子供|こども}のころ、{兄|あに}___よくいじめられた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The agent in these passive sentences is marked に (から also possible for praise)."
+  },
+  {
+    "id": "particle-063",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み}",
+    "prompt": "{寝|ね}ている{間|あいだ}に、どろぼう___かばんを{盗|ぬす}まれた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The agent in these passive sentences is marked に (から also possible for praise)."
+  },
+  {
+    "id": "particle-064",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み}",
+    "prompt": "{公園|こうえん}で{蚊|か}___{刺|さ}されてしまった。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The agent in these passive sentences is marked に (から also possible for praise)."
+  },
+  {
+    "id": "particle-065",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み}",
+    "prompt": "{弟|おとうと}___カメラを{壊|こわ}されて、{怒|おこ}った。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The agent in these passive sentences is marked に (から also possible for praise)."
+  },
+  {
+    "id": "particle-066",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てある",
+    "prompt": "{壁|かべ}にポスター___{貼|は}ってあります。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "が is the textbook result-state pattern. を is also possible with a transitive verb when emphasizing intentional preparation."
+  },
+  {
+    "id": "particle-067",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てある",
+    "prompt": "{机|つくえ}の{上|うえ}に{手紙|てがみ}___{置|お}いてあるよ。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "が is the textbook result-state pattern. を is also possible with a transitive verb when emphasizing intentional preparation."
+  },
+  {
+    "id": "particle-068",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てある",
+    "prompt": "プレゼントの{準備|じゅんび}はできた？ うん、プレゼント___もう{包|つつ}んである。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "が is the textbook result-state pattern. を is also possible with a transitive verb when emphasizing intentional preparation."
+  },
+  {
+    "id": "particle-069",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てある",
+    "prompt": "{会議|かいぎ}のために、いす___{並|なら}べてあります。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "が is the textbook result-state pattern. を is also possible with a transitive verb when emphasizing intentional preparation."
+  },
+  {
+    "id": "particle-070",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てある",
+    "prompt": "ドアに{名前|なまえ}___{書|か}いてある。",
+    "answers": [
+      "が",
+      "を"
+    ],
+    "explanation": "が is the textbook result-state pattern. を is also possible with a transitive verb when emphasizing intentional preparation."
+  },
+  {
+    "id": "particle-071",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てほしい",
+    "prompt": "{両親|りょうしん}___{私|わたし}のことをあきらめないでほしい。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you want to act is normally marked に."
+  },
+  {
+    "id": "particle-072",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てほしい",
+    "prompt": "{友達|ともだち}___{日本語|にほんご}の{勉強|べんきょう}を{手伝|てつだ}ってほしい。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you want to act is normally marked に."
+  },
+  {
+    "id": "particle-073",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てほしい",
+    "prompt": "{弟|おとうと}___もう{少|すこ}し{静|しず}かにしてほしいなあ。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you want to act is normally marked に."
+  },
+  {
+    "id": "particle-074",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てほしい",
+    "prompt": "{先生|せんせい}___{昔|むかし}の{話|はなし}をしてほしい。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you want to act is normally marked に."
+  },
+  {
+    "id": "particle-075",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てほしい",
+    "prompt": "{彼|かれ}___もっと{連絡|れんらく}してほしい。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person you want to act is normally marked に."
+  },
+  {
+    "id": "particle-076",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{使役|しえき}",
+    "prompt": "{社長|しゃちょう}はよく{同僚|どうりょう}___コピーを{取|と}らせる。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "With a transitive verb, the causee is marked に."
+  },
+  {
+    "id": "particle-077",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{使役|しえき}",
+    "prompt": "{母|はは}は{弟|おとうと}___{部屋|へや}の{掃除|そうじ}をさせた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "With a transitive verb, the causee is marked に."
+  },
+  {
+    "id": "particle-078",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{使役|しえき}",
+    "prompt": "{親|おや}は{子供|こども}___{野菜|やさい}を{食|た}べさせる。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "With a transitive verb, the causee is marked に."
+  },
+  {
+    "id": "particle-079",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{使役|しえき}",
+    "prompt": "{先生|せんせい}は{学生|がくせい}___スピーチをさせた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "With a transitive verb, the causee is marked に."
+  },
+  {
+    "id": "particle-080",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{使役|しえき}",
+    "prompt": "{姉|あね}は{妹|いもうと}___{重|おも}い{荷物|にもつ}を{持|も}たせた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "With a transitive verb, the causee is marked に."
+  },
+  {
+    "id": "particle-081",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み}",
+    "prompt": "{子供|こども}のころ、{親|おや}___ピアノを{習|なら}わされた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person who forces the action is marked に."
+  },
+  {
+    "id": "particle-082",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み}",
+    "prompt": "{私|わたし}は{先生|せんせい}___{同|おな}じ{文|ぶん}を{何度|なんど}も{書|か}かされた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person who forces the action is marked に."
+  },
+  {
+    "id": "particle-083",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み}",
+    "prompt": "バイトで{店長|てんちょう}___{長|なが}い{時間|じかん}{働|はたら}かされた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person who forces the action is marked に."
+  },
+  {
+    "id": "particle-084",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み}",
+    "prompt": "{友達|ともだち}___{好|す}きじゃない{映画|えいが}を{見|み}させられた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person who forces the action is marked に."
+  },
+  {
+    "id": "particle-085",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み}",
+    "prompt": "{父|ちち}___{車|くるま}を{洗|あら}わされた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "The person who forces the action is marked に."
+  },
+  {
+    "id": "particle-086",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{答|こた}える",
+    "prompt": "{先生|せんせい}の{質問|しつもん}___{答|こた}えられなくて、{困|こま}った。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{答|こた}える takes に for the question."
+  },
+  {
+    "id": "particle-087",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{答|こた}える",
+    "prompt": "{難|むずか}しい{質問|しつもん}___{答|こた}えさせられた。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{答|こた}える takes に for the question."
+  },
+  {
+    "id": "particle-088",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{答|こた}える",
+    "prompt": "この{質問|しつもん}___{日本語|にほんご}で{答|こた}えなさい。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{答|こた}える takes に for the question."
+  },
+  {
+    "id": "particle-089",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{答|こた}える",
+    "prompt": "{全部|ぜんぶ}の{質問|しつもん}___{答|こた}えるまで、{帰|かえ}ってはいけません。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{答|こた}える takes に for the question."
+  },
+  {
+    "id": "particle-090",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "{答|こた}える",
+    "prompt": "{彼|かれ}は{私|わたし}の{質問|しつもん}___{答|こた}えてくれなかった。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "{答|こた}える takes に for the question."
+  },
+  {
+    "id": "particle-091",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{準備|じゅんび}・{場所|ばしょ}",
+    "prompt": "{机|つくえ}の{上|うえ}___{書類|しょるい}を{置|お}いておいてください。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Use に for the place where something is put, inserted or written."
+  },
+  {
+    "id": "particle-092",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{準備|じゅんび}・{場所|ばしょ}",
+    "prompt": "{壁|かべ}___ポスターを{貼|は}りました。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Use に for the place where something is put, inserted or written."
+  },
+  {
+    "id": "particle-093",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{準備|じゅんび}・{場所|ばしょ}",
+    "prompt": "かばんの{中|なか}___スマホを{入|い}れたのに、なくなった。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Use に for the place where something is put, inserted or written."
+  },
+  {
+    "id": "particle-094",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{準備|じゅんび}・{場所|ばしょ}",
+    "prompt": "{冷蔵庫|れいぞうこ}___{牛乳|ぎゅうにゅう}を{入|い}れてある。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Use に for the place where something is put, inserted or written."
+  },
+  {
+    "id": "particle-095",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "{準備|じゅんび}・{場所|ばしょ}",
+    "prompt": "ドア___{名前|なまえ}を{書|か}いておきました。",
+    "answers": [
+      "に"
+    ],
+    "explanation": "Use に for the place where something is put, inserted or written."
+  },
+  {
+    "id": "particle-096",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{心配|しんぱい}",
+    "prompt": "{週末|しゅうまつ}は{台風|たいふう}___{心配|しんぱい}ですね。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "{心配|しんぱい}だ takes が for the concern."
+  },
+  {
+    "id": "particle-097",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{心配|しんぱい}",
+    "prompt": "{帰|かえ}ってこない{子供|こども}___{心配|しんぱい}だ。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "{心配|しんぱい}だ takes が for the concern."
+  },
+  {
+    "id": "particle-098",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{心配|しんぱい}",
+    "prompt": "{明日|あした}の{試験|しけん}の{結果|けっか}___{心配|しんぱい}で{眠|ねむ}れない。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "{心配|しんぱい}だ takes が for the concern."
+  },
+  {
+    "id": "particle-099",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{心配|しんぱい}",
+    "prompt": "{留学|りゅうがく}している{妹|いもうと}___{心配|しんぱい}です。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "{心配|しんぱい}だ takes が for the concern."
+  },
+  {
+    "id": "particle-100",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "{心配|しんぱい}",
+    "prompt": "お{金|かね}がなくなって、これからの{生活|せいかつ}___{心配|しんぱい}だ。",
+    "answers": [
+      "が"
+    ],
+    "explanation": "{心配|しんぱい}だ takes が for the concern."
+  },
+  {
+    "id": "contrast-001",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{卒業|そつぎょう}する___、この{町|まち}に{住|す}み{続|つづ}けるつもりです。",
+    "answers": [
+      "まで"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "まで",
+      "までに"
+    ]
+  },
+  {
+    "id": "contrast-002",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{会議|かいぎ}が{始|はじ}まる___、{書類|しょるい}の{準備|じゅんび}を{終|お}わらせてください。",
+    "answers": [
+      "までに"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "までに",
+      "まで"
+    ]
+  },
+  {
+    "id": "contrast-003",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{雨|あめ}がやむ___、ここで{待|ま}っていよう。",
+    "answers": [
+      "まで"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "まで",
+      "までに"
+    ]
+  },
+  {
+    "id": "contrast-004",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{来週|らいしゅう}の{月曜日|げつようび}___、レポートを{出|だ}さなければいけません。",
+    "answers": [
+      "までに"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "までに",
+      "まで"
+    ]
+  },
+  {
+    "id": "contrast-005",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{終電|しゅうでん}が{出|で}る___、{駅|えき}に{着|つ}かなければ。",
+    "answers": [
+      "までに"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "までに",
+      "まで"
+    ]
+  },
+  {
+    "id": "contrast-006",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{先生|せんせい}が{来|く}る___、ずっとここで{待|ま}たされた。",
+    "answers": [
+      "まで"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "まで",
+      "までに"
+    ]
+  },
+  {
+    "id": "contrast-007",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{両親|りょうしん}が{帰|かえ}ってくる___、{部屋|へや}の{掃除|そうじ}をすませなさい。",
+    "answers": [
+      "までに"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "までに",
+      "まで"
+    ]
+  },
+  {
+    "id": "contrast-008",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{試験|しけん}が{終|お}わる___、ゲームをしないことにした。",
+    "answers": [
+      "まで"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "まで",
+      "までに"
+    ]
+  },
+  {
+    "id": "contrast-009",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{八時|はちじ}___、{必|かなら}ず{家|いえ}に{帰|かえ}ってきなさい。",
+    "answers": [
+      "までに"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "までに",
+      "まで"
+    ]
+  },
+  {
+    "id": "contrast-010",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{友達|ともだち}が{戻|もど}ってくる___、{犬|いぬ}の{世話|せわ}をしてあげる。",
+    "answers": [
+      "まで"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "まで",
+      "までに"
+    ]
+  },
+  {
+    "id": "contrast-011",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{留学|りゅうがく}する___、お{金|かね}を{十万円|じゅうまんえん}ためたい。",
+    "answers": [
+      "までに"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "までに",
+      "まで"
+    ]
+  },
+  {
+    "id": "contrast-012",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "まで / までに",
+    "prompt": "{全部|ぜんぶ}{分|わ}かる___、{何度|なんど}も{読|よ}むつもりだ。",
+    "answers": [
+      "まで"
+    ],
+    "explanation": "まで = duration endpoint; までに = deadline for completion.",
+    "options": [
+      "まで",
+      "までに"
+    ]
+  },
+  {
+    "id": "contrast-013",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{寝|ね}ている___、どろぼうに{入|はい}られた。",
+    "answers": [
+      "{間|あいだ}に"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}に",
+      "{間|あいだ}"
+    ]
+  },
+  {
+    "id": "contrast-014",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{両親|りょうしん}が{留守|るす}の___、ずっと{犬|いぬ}の{世話|せわ}をしていた。",
+    "answers": [
+      "{間|あいだ}"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}",
+      "{間|あいだ}に"
+    ]
+  },
+  {
+    "id": "contrast-015",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{昼寝|ひるね}をしている___、{電話|でんわ}が{一回|いっかい}あった。",
+    "answers": [
+      "{間|あいだ}に"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}に",
+      "{間|あいだ}"
+    ]
+  },
+  {
+    "id": "contrast-016",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{会議|かいぎ}の___、ずっと{立|た}っていた。",
+    "answers": [
+      "{間|あいだ}"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}",
+      "{間|あいだ}に"
+    ]
+  },
+  {
+    "id": "contrast-017",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{友達|ともだち}が{買|か}い{物|もの}をしている___、{一度|いちど}{家|いえ}に{帰|かえ}った。",
+    "answers": [
+      "{間|あいだ}に"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}に",
+      "{間|あいだ}"
+    ]
+  },
+  {
+    "id": "contrast-018",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{母|はは}が{入院|にゅういん}している___、{毎日|まいにち}{晩|ばん}ご{飯|はん}を{作|つく}った。",
+    "answers": [
+      "{間|あいだ}"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}",
+      "{間|あいだ}に"
+    ]
+  },
+  {
+    "id": "contrast-019",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{私|わたし}が{留守|るす}の___、{机|つくえ}の{上|うえ}のスマホがなくなった。",
+    "answers": [
+      "{間|あいだ}に"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}に",
+      "{間|あいだ}"
+    ]
+  },
+  {
+    "id": "contrast-020",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{映画|えいが}を{見|み}ている___、ずっと{泣|な}いていた。",
+    "answers": [
+      "{間|あいだ}"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}",
+      "{間|あいだ}に"
+    ]
+  },
+  {
+    "id": "contrast-021",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{大学|だいがく}にいる___、{一度|いちど}は{日本|にほん}に{留学|りゅうがく}したい。",
+    "answers": [
+      "{間|あいだ}に"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}に",
+      "{間|あいだ}"
+    ]
+  },
+  {
+    "id": "contrast-022",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{間|あいだ} / {間|あいだ}に",
+    "prompt": "{電車|でんしゃ}に{乗|の}っている___、ずっと{書類|しょるい}を{読|よ}んでいた。",
+    "answers": [
+      "{間|あいだ}"
+    ],
+    "explanation": "{間|あいだ} emphasizes a continuing activity; {間|あいだ}に places an event within that interval.",
+    "options": [
+      "{間|あいだ}",
+      "{間|あいだ}に"
+    ]
+  },
+  {
+    "id": "contrast-023",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "たった{今|いま}{決|き}めた。{来年|らいねん}{留学|りゅうがく}する___。",
+    "answers": [
+      "ことにした"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにした",
+      "ことにしている"
+    ]
+  },
+  {
+    "id": "contrast-024",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "{健康|けんこう}のために、{毎朝|まいあさ}{散歩|さんぽ}する___。もう{三年|さんねん}も{続|つづ}けている。",
+    "answers": [
+      "ことにしている"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにしている",
+      "ことにした"
+    ]
+  },
+  {
+    "id": "contrast-025",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "{今日|きょう}{決|き}めたんだけど、{来月|らいげつ}からバイトをやめる___。",
+    "answers": [
+      "ことにした"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにした",
+      "ことにしていた"
+    ]
+  },
+  {
+    "id": "contrast-026",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "{私|わたし}はいつも{寝|ね}る{前|まえ}にメッセージをチェックする___。",
+    "answers": [
+      "ことにしている"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにしている",
+      "ことにする"
+    ]
+  },
+  {
+    "id": "contrast-027",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "{友達|ともだち}と{相談|そうだん}して、{明日|あした}は{電車|でんしゃ}で{行|い}く___。さっき{決|き}めた。",
+    "answers": [
+      "ことにした"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにした",
+      "ことにしている"
+    ]
+  },
+  {
+    "id": "contrast-028",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "{昔|むかし}から、{日曜日|にちようび}には{両親|りょうしん}に{連絡|れんらく}する___。",
+    "answers": [
+      "ことにしている"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにしている",
+      "ことにした"
+    ]
+  },
+  {
+    "id": "contrast-029",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "{今度|こんど}の{旅行|りょこう}は、ホテルに{泊|と}まらない___。たった{今|いま}{決|き}めた。",
+    "answers": [
+      "ことにした"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにした",
+      "ことにしていた"
+    ]
+  },
+  {
+    "id": "contrast-030",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "{環境|かんきょう}のために、{毎日|まいにち}{水|みず}を{大切|たいせつ}にする___。これが{私|わたし}のいつものルールだ。",
+    "answers": [
+      "ことにしている"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにしている",
+      "ことにした"
+    ]
+  },
+  {
+    "id": "contrast-031",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "まだ{決|き}めていなかったが、たった{今|いま}、{日本語|にほんご}の{勉強|べんきょう}を{続|つづ}ける___。",
+    "answers": [
+      "ことにした"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにした",
+      "ことにしていた"
+    ]
+  },
+  {
+    "id": "contrast-032",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "ことにする / ことにしている",
+    "prompt": "もう{何年|なんねん}も、{夜|よる}はコーヒーを{飲|の}まない___。",
+    "answers": [
+      "ことにしている"
+    ],
+    "explanation": "A new decision uses ことにする; an established personal routine uses ことにしている.",
+    "options": [
+      "ことにしている",
+      "ことにした"
+    ]
+  },
+  {
+    "id": "contrast-033",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{子供|こども}のころ、{私|わたし}は{母|はは}に{嫌|きら}いな{野菜|やさい}を___。",
+    "answers": [
+      "{食|た}べさせられた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{食|た}べさせられた",
+      "{食|た}べさせた"
+    ]
+  },
+  {
+    "id": "contrast-034",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{母|はは}は{弟|おとうと}に{野菜|やさい}を___。",
+    "answers": [
+      "{食|た}べさせた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{食|た}べさせた",
+      "{食|た}べさせられた"
+    ]
+  },
+  {
+    "id": "contrast-035",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{先生|せんせい}は{学生|がくせい}に{漢字|かんじ}を{何度|なんど}も___。",
+    "answers": [
+      "{書|か}かせた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{書|か}かせた",
+      "{書|か}かされた"
+    ]
+  },
+  {
+    "id": "contrast-036",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{学生|がくせい}は{先生|せんせい}に{同|おな}じ{漢字|かんじ}を{何度|なんど}も___。",
+    "answers": [
+      "{書|か}かされた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{書|か}かされた",
+      "{書|か}かせた"
+    ]
+  },
+  {
+    "id": "contrast-037",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{社長|しゃちょう}は{私|わたし}に{長|なが}いスピーチを___。",
+    "answers": [
+      "させた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "させた",
+      "させられた"
+    ]
+  },
+  {
+    "id": "contrast-038",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{私|わたし}は{社長|しゃちょう}に{長|なが}いスピーチを___。",
+    "answers": [
+      "させられた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "させられた",
+      "させた"
+    ]
+  },
+  {
+    "id": "contrast-039",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{兄|あに}は{弟|おとうと}に{荷物|にもつ}を___。",
+    "answers": [
+      "{持|も}たせた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{持|も}たせた",
+      "{持|も}たされた"
+    ]
+  },
+  {
+    "id": "contrast-040",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{弟|おとうと}は{兄|あに}に{重|おも}い{荷物|にもつ}を___ので、{疲|つか}れてしまった。",
+    "answers": [
+      "{持|も}たされた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{持|も}たされた",
+      "{持|も}たせた"
+    ]
+  },
+  {
+    "id": "contrast-041",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{親|おや}は{子供|こども}を{外|そと}で___。",
+    "answers": [
+      "{遊|あそ}ばせた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{遊|あそ}ばせた",
+      "{遊|あそ}ばされた"
+    ]
+  },
+  {
+    "id": "contrast-042",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{私|わたし}は{親|おや}に{雨|あめ}の{中|なか}を___。いやだった。",
+    "answers": [
+      "{歩|ある}かされた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{歩|ある}かされた",
+      "{歩|ある}かせた"
+    ]
+  },
+  {
+    "id": "contrast-043",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{父|ちち}は{妹|いもうと}に{車|くるま}を___。",
+    "answers": [
+      "{洗|あら}わせた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{洗|あら}わせた",
+      "{洗|あら}わされた"
+    ]
+  },
+  {
+    "id": "contrast-044",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{妹|いもうと}は{父|ちち}に{車|くるま}を___。",
+    "answers": [
+      "{洗|あら}わされた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{洗|あら}わされた",
+      "{洗|あら}わせた"
+    ]
+  },
+  {
+    "id": "contrast-045",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{店長|てんちょう}は{学生|がくせい}を{夜|よる}{遅|おそ}くまで___。",
+    "answers": [
+      "{働|はたら}かせた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{働|はたら}かせた",
+      "{働|はたら}かされた"
+    ]
+  },
+  {
+    "id": "contrast-046",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{私|わたし}は{店長|てんちょう}に{夜|よる}{遅|おそ}くまで___。",
+    "answers": [
+      "{働|はたら}かされた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{働|はたら}かされた",
+      "{働|はたら}かせた"
+    ]
+  },
+  {
+    "id": "contrast-047",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{母|はは}は{子供|こども}に{部屋|へや}を___。",
+    "answers": [
+      "{掃除|そうじ}させた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{掃除|そうじ}させた",
+      "{掃除|そうじ}させられた"
+    ]
+  },
+  {
+    "id": "contrast-048",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{使役|しえき} / {使役|しえき}{受|う}け{身|み}",
+    "prompt": "{子供|こども}は{母|はは}に{部屋|へや}を___。",
+    "answers": [
+      "{掃除|そうじ}させられた"
+    ],
+    "explanation": "Identify who forces the action and who is forced. Causative makes/lets; causative-passive is made to do.",
+    "options": [
+      "{掃除|そうじ}させられた",
+      "{掃除|そうじ}させた"
+    ]
+  },
+  {
+    "id": "contrast-049",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{頼|たの}んでもいないのに、{弟|おとうと}に{大切|たいせつ}な{手紙|てがみ}を___。",
+    "answers": [
+      "{読|よ}まれた"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{読|よ}まれた",
+      "{読|よ}んでもらった"
+    ]
+  },
+  {
+    "id": "contrast-050",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{読|よ}めない{漢字|かんじ}があったので、{先生|せんせい}に{手紙|てがみ}を___。",
+    "answers": [
+      "{読|よ}んでもらった"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{読|よ}んでもらった",
+      "{読|よ}まれた"
+    ]
+  },
+  {
+    "id": "contrast-051",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{留守|るす}の{間|あいだ}に、どろぼうにお{金|かね}を___。",
+    "answers": [
+      "{取|と}られた"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{取|と}られた",
+      "{取|と}ってもらった"
+    ]
+  },
+  {
+    "id": "contrast-052",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{荷物|にもつ}が{重|おも}かったので、{友達|ともだち}に{持|も}っていたかばんを___。{助|たす}かった。",
+    "answers": [
+      "{持|も}ってもらった"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{持|も}ってもらった",
+      "{持|も}たれた"
+    ]
+  },
+  {
+    "id": "contrast-053",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{誰|だれ}かにスマホを___ので、{警察|けいさつ}に{連絡|れんらく}した。",
+    "answers": [
+      "{盗|ぬす}まれた"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{盗|ぬす}まれた",
+      "{盗|ぬす}んでもらった"
+    ]
+  },
+  {
+    "id": "contrast-054",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{頼|たの}んで、{友達|ともだち}に{日本語|にほんご}の{作文|さくぶん}を___。",
+    "answers": [
+      "{直|なお}してもらった"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{直|なお}してもらった",
+      "{直|なお}された"
+    ]
+  },
+  {
+    "id": "contrast-055",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{電車|でんしゃ}で{知|し}らない{人|ひと}に{足|あし}を___。{痛|いた}かった。",
+    "answers": [
+      "{踏|ふ}まれた"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{踏|ふ}まれた",
+      "{踏|ふ}んでもらった"
+    ]
+  },
+  {
+    "id": "contrast-056",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{道|みち}が{分|わ}からなかったので、{駅|えき}の{人|ひと}に{道|みち}を___。",
+    "answers": [
+      "{教|おし}えてもらった"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{教|おし}えてもらった",
+      "{教|おし}えさせられた"
+    ]
+  },
+  {
+    "id": "contrast-057",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{私|わたし}が{寝|ね}ている{間|あいだ}に、{弟|おとうと}にケーキを___。{楽|たの}しみにしていたのに。",
+    "answers": [
+      "{食|た}べられた"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{食|た}べられた",
+      "{食|た}べてもらった"
+    ]
+  },
+  {
+    "id": "contrast-058",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} / てもらう",
+    "prompt": "{自分|じぶん}では{重|おも}すぎてできなかったので、{同僚|どうりょう}に{荷物|にもつ}を___。",
+    "answers": [
+      "{運|はこ}んでもらった"
+    ],
+    "explanation": "Passive describes an action received; てもらう emphasizes a benefit received. Follow the given context.",
+    "options": [
+      "{運|はこ}んでもらった",
+      "{運|はこ}ばされた"
+    ]
+  },
+  {
+    "id": "contrast-059",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "{環境|かんきょう}のために、{町|まち}をもっときれいに___。",
+    "answers": [
+      "する"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "する",
+      "なる"
+    ]
+  },
+  {
+    "id": "contrast-060",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "{掃除|そうじ}したので、{部屋|へや}がきれいに___。",
+    "answers": [
+      "なった"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "なった",
+      "した"
+    ]
+  },
+  {
+    "id": "contrast-061",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "テレビの{音|おと}をもう{少|すこ}し{小|ちい}さく___ください。",
+    "answers": [
+      "して"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "して",
+      "なって"
+    ]
+  },
+  {
+    "id": "contrast-062",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "{雨|あめ}がやんで、{天気|てんき}がよく___。",
+    "answers": [
+      "なった"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "なった",
+      "した"
+    ]
+  },
+  {
+    "id": "contrast-063",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "{子供|こども}の{部屋|へや}を{明|あか}るく___ために、{窓|まど}を{開|あ}けた。",
+    "answers": [
+      "する"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "する",
+      "なる"
+    ]
+  },
+  {
+    "id": "contrast-064",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "{日本語|にほんご}を{毎日|まいにち}{話|はな}せば、もっと{上手|じょうず}に___よ。",
+    "answers": [
+      "なる"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "なる",
+      "する"
+    ]
+  },
+  {
+    "id": "contrast-065",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "{社長|しゃちょう}は{会議|かいぎ}の{時間|じかん}を{短|みじか}く___。",
+    "answers": [
+      "した"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "した",
+      "なった"
+    ]
+  },
+  {
+    "id": "contrast-066",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "{冬|ふゆ}になって、{日|ひ}が{短|みじか}く___。",
+    "answers": [
+      "なった"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "なった",
+      "した"
+    ]
+  },
+  {
+    "id": "contrast-067",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "{荷物|にもつ}を{少|すこ}し{軽|かる}く___ほしい。",
+    "answers": [
+      "して"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "して",
+      "なって"
+    ]
+  },
+  {
+    "id": "contrast-068",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "する / なる",
+    "prompt": "{薬|くすり}を{飲|の}んだので、{母|はは}は{元気|げんき}に___。",
+    "answers": [
+      "なった"
+    ],
+    "explanation": "Adjective + する changes something deliberately (object を); なる describes a change of state (subject が).",
+    "options": [
+      "なった",
+      "した"
+    ]
+  },
+  {
+    "id": "contrast-069",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "{毎日|まいにち}{練習|れんしゅう}していた___、{試合|しあい}に{負|ま}けてしまった。",
+    "answers": [
+      "のに"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "のに",
+      "ば"
+    ]
+  },
+  {
+    "id": "contrast-070",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "{明日|あした}{雨|あめ}が___、{試合|しあい}は{予定|よてい}どおり{行|おこな}います。",
+    "answers": [
+      "{降|ふ}っても"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "{降|ふ}っても",
+      "{降|ふ}ったのに"
+    ]
+  },
+  {
+    "id": "contrast-071",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "{薬|くすり}を___、たぶん{元気|げんき}になりますよ。",
+    "answers": [
+      "{飲|の}めば"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "{飲|の}めば",
+      "{飲|の}んだのに"
+    ]
+  },
+  {
+    "id": "contrast-072",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "{約束|やくそく}した___、{彼|かれ}は{来|こ}なかった。",
+    "answers": [
+      "のに"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "のに",
+      "ば"
+    ]
+  },
+  {
+    "id": "contrast-073",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "どんなに{忙|いそが}しく___、{毎日|まいにち}{勉強|べんきょう}することにしている。",
+    "answers": [
+      "ても"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "ても",
+      "のに"
+    ]
+  },
+  {
+    "id": "contrast-074",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "{急|いそ}げ___、{終電|しゅうでん}に{間|ま}に{合|あ}うかもしれない。",
+    "answers": [
+      "ば"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "ば",
+      "ても"
+    ]
+  },
+  {
+    "id": "contrast-075",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "{天気|てんき}がいい___、{外|そと}で{遊|あそ}ばせてくれなかった。",
+    "answers": [
+      "のに"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "のに",
+      "ば"
+    ]
+  },
+  {
+    "id": "contrast-076",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "{高|たか}く___、{気|き}に{入|い}れば{買|か}うつもりです。",
+    "answers": [
+      "ても"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "ても",
+      "のに"
+    ]
+  },
+  {
+    "id": "contrast-077",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "{時間|じかん}があれ___、{手伝|てつだ}ってあげられるよ。",
+    "answers": [
+      "ば"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "ば",
+      "のに"
+    ]
+  },
+  {
+    "id": "contrast-078",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "のに / ても / ば",
+    "prompt": "{休|やす}みだった___、{会社|かいしゃ}で{働|はたら}かされた。",
+    "answers": [
+      "のに"
+    ],
+    "explanation": "のに expresses an actual surprising contrast; ても means even if; ば states a condition.",
+    "options": [
+      "のに",
+      "ば"
+    ]
+  },
+  {
+    "id": "contrast-079",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "ように / ような",
+    "prompt": "{鳥|とり}の___{空|そら}を{飛|と}びたい。",
+    "answers": [
+      "ように"
+    ],
+    "explanation": "ように modifies a verb/adjective; ような modifies a noun.",
+    "options": [
+      "ように",
+      "ような"
+    ]
+  },
+  {
+    "id": "contrast-080",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "ように / ような",
+    "prompt": "{夢|ゆめ}の___{生活|せいかつ}をしたい。",
+    "answers": [
+      "ような"
+    ],
+    "explanation": "ように modifies a verb/adjective; ような modifies a noun.",
+    "options": [
+      "ような",
+      "ように"
+    ]
+  },
+  {
+    "id": "contrast-081",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "ように / ような",
+    "prompt": "{先生|せんせい}の___{日本語|にほんご}を{上手|じょうず}に{話|はな}したい。",
+    "answers": [
+      "ように"
+    ],
+    "explanation": "ように modifies a verb/adjective; ような modifies a noun.",
+    "options": [
+      "ように",
+      "ような"
+    ]
+  },
+  {
+    "id": "contrast-082",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "ように / ような",
+    "prompt": "{山|やま}の___ケーキを{作|つく}った。",
+    "answers": [
+      "ような"
+    ],
+    "explanation": "ように modifies a verb/adjective; ような modifies a noun.",
+    "options": [
+      "ような",
+      "ように"
+    ]
+  },
+  {
+    "id": "contrast-083",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "ように / ような",
+    "prompt": "{魚|さかな}の___{泳|およ}げるようになりたい。",
+    "answers": [
+      "ように"
+    ],
+    "explanation": "ように modifies a verb/adjective; ような modifies a noun.",
+    "options": [
+      "ように",
+      "ような"
+    ]
+  },
+  {
+    "id": "contrast-084",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "ように / ような",
+    "prompt": "{子供|こども}の___{顔|かお}をして{泣|な}いていた。",
+    "answers": [
+      "ような"
+    ],
+    "explanation": "ように modifies a verb/adjective; ような modifies a noun.",
+    "options": [
+      "ような",
+      "ように"
+    ]
+  },
+  {
+    "id": "contrast-085",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "てある / ている",
+    "prompt": "{会議|かいぎ}の{準備|じゅんび}をしたので、{窓|まど}が___。",
+    "answers": [
+      "{開|あ}けてある"
+    ],
+    "explanation": "Intentional preparation is expressed by transitive てある; spontaneous resulting state by intransitive ている.",
+    "options": [
+      "{開|あ}けてある",
+      "{開|あ}いてある"
+    ]
+  },
+  {
+    "id": "contrast-086",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "てある / ている",
+    "prompt": "{風|かぜ}で{窓|まど}が___。",
+    "answers": [
+      "{開|あ}いている"
+    ],
+    "explanation": "Intentional preparation is expressed by transitive てある; spontaneous resulting state by intransitive ている.",
+    "options": [
+      "{開|あ}いている",
+      "{開|あ}いてある"
+    ]
+  },
+  {
+    "id": "contrast-087",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "てある / ている",
+    "prompt": "{留守|るす}にするため、ドアが___。",
+    "answers": [
+      "{閉|し}めてある"
+    ],
+    "explanation": "Intentional preparation is expressed by transitive てある; spontaneous resulting state by intransitive ている.",
+    "options": [
+      "{閉|し}めてある",
+      "{閉|し}まってある"
+    ]
+  },
+  {
+    "id": "contrast-088",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "てある / ている",
+    "prompt": "{誰|だれ}も{電気|でんき}を{消|け}していないのに、{電気|でんき}が___。",
+    "answers": [
+      "{消|き}えている"
+    ],
+    "explanation": "Intentional preparation is expressed by transitive てある; spontaneous resulting state by intransitive ている.",
+    "options": [
+      "{消|き}えている",
+      "{消|き}えてある"
+    ]
+  },
+  {
+    "id": "contrast-089",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "てある / ている",
+    "prompt": "お{客|きゃく}さんが{来|く}るので、いすが___。",
+    "answers": [
+      "{並|なら}べてある"
+    ],
+    "explanation": "Intentional preparation is expressed by transitive てある; spontaneous resulting state by intransitive ている.",
+    "options": [
+      "{並|なら}べてある",
+      "{並|なら}んである"
+    ]
+  },
+  {
+    "id": "contrast-090",
+    "kind": "contrast",
+    "lesson": 21,
+    "topic": "てある / ている",
+    "prompt": "{机|つくえ}の{上|うえ}に{書類|しょるい}が___。{私|わたし}が{準備|じゅんび}しておいたんだ。",
+    "answers": [
+      "{置|お}いてある"
+    ],
+    "explanation": "Intentional preparation is expressed by transitive てある; spontaneous resulting state by intransitive ている.",
+    "options": [
+      "{置|お}いてある",
+      "{置|お}いている"
+    ]
+  },
+  {
+    "id": "contrast-091",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "させてくれる / させてもらう",
+    "prompt": "{先生|せんせい}は{私|わたし}に{早|はや}く{帰|かえ}らせて___。",
+    "answers": [
+      "くれた"
+    ],
+    "explanation": "くれる: the giver is subject; もらう: the receiver is subject, with the giver marked に.",
+    "options": [
+      "くれた",
+      "もらった"
+    ]
+  },
+  {
+    "id": "contrast-092",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "させてくれる / させてもらう",
+    "prompt": "{私|わたし}は{先生|せんせい}に{早|はや}く{帰|かえ}らせて___。",
+    "answers": [
+      "もらった"
+    ],
+    "explanation": "くれる: the giver is subject; もらう: the receiver is subject, with the giver marked に.",
+    "options": [
+      "もらった",
+      "くれた"
+    ]
+  },
+  {
+    "id": "contrast-093",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "させてくれる / させてもらう",
+    "prompt": "{両親|りょうしん}は{私|わたし}に{留学|りゅうがく}させて___。",
+    "answers": [
+      "くれた"
+    ],
+    "explanation": "くれる: the giver is subject; もらう: the receiver is subject, with the giver marked に.",
+    "options": [
+      "くれた",
+      "もらった"
+    ]
+  },
+  {
+    "id": "contrast-094",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "させてくれる / させてもらう",
+    "prompt": "{私|わたし}は{両親|りょうしん}に{留学|りゅうがく}させて___。",
+    "answers": [
+      "もらった"
+    ],
+    "explanation": "くれる: the giver is subject; もらう: the receiver is subject, with the giver marked に.",
+    "options": [
+      "もらった",
+      "くれた"
+    ]
+  },
+  {
+    "id": "contrast-095",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "させてくれる / させてもらう",
+    "prompt": "{社長|しゃちょう}は{私|わたし}に{休|やす}ませて___。",
+    "answers": [
+      "くれた"
+    ],
+    "explanation": "くれる: the giver is subject; もらう: the receiver is subject, with the giver marked に.",
+    "options": [
+      "くれた",
+      "もらった"
+    ]
+  },
+  {
+    "id": "contrast-096",
+    "kind": "contrast",
+    "lesson": 22,
+    "topic": "させてくれる / させてもらう",
+    "prompt": "{私|わたし}は{社長|しゃちょう}に{休|やす}ませて___。",
+    "answers": [
+      "もらった"
+    ],
+    "explanation": "くれる: the giver is subject; もらう: the receiver is subject, with the giver marked に.",
+    "options": [
+      "もらった",
+      "くれた"
+    ]
+  },
+  {
+    "id": "contrast-097",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{方|かた} / の",
+    "prompt": "このアプリの{使|つか}い___を{教|おし}えてください。",
+    "answers": [
+      "{方|かた}"
+    ],
+    "explanation": "A method uses the verb stem + {方|かた}; a nominalized action uses dictionary form + の.",
+    "options": [
+      "{方|かた}",
+      "の"
+    ]
+  },
+  {
+    "id": "contrast-098",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{方|かた} / の",
+    "prompt": "{漢字|かんじ}を{覚|おぼ}える___が{苦手|にがて}です。",
+    "answers": [
+      "の"
+    ],
+    "explanation": "A method uses the verb stem + {方|かた}; a nominalized action uses dictionary form + の.",
+    "options": [
+      "の",
+      "{方|かた}"
+    ]
+  },
+  {
+    "id": "contrast-099",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{方|かた} / の",
+    "prompt": "この{料理|りょうり}の{作|つく}り___が{分|わ}かりません。",
+    "answers": [
+      "{方|かた}"
+    ],
+    "explanation": "A method uses the verb stem + {方|かた}; a nominalized action uses dictionary form + の.",
+    "options": [
+      "{方|かた}",
+      "の"
+    ]
+  },
+  {
+    "id": "contrast-100",
+    "kind": "contrast",
+    "lesson": 23,
+    "topic": "{方|かた} / の",
+    "prompt": "{日本語|にほんご}で{話|はな}す___が{好|す}きです。",
+    "answers": [
+      "の"
+    ],
+    "explanation": "A method uses the verb stem + {方|かた}; a nominalized action uses dictionary form + の.",
+    "options": [
+      "の",
+      "{方|かた}"
+    ]
+  },
+  {
+    "id": "conjugation_choice-001",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{留守|るす}の{間|あいだ}に、{私|わたし}はどろぼうにお{金|かね}を___。",
+    "answers": [
+      "{盗|ぬす}まれた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{盗|ぬす}む",
+    "options": [
+      "{盗|ぬす}まれた",
+      "{盗|ぬす}ませた",
+      "{盗|ぬす}ませられた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-001",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{旅行|りょこう}している{間|あいだ}に、{友達|ともだち}はパスポートを___。",
+    "answers": [
+      "{盗|ぬす}まれた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{盗|ぬす}む"
+  },
+  {
+    "id": "conjugation_choice-002",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{電車|でんしゃ}で{足|あし}を___ので、{痛|いた}かった。",
+    "answers": [
+      "{踏|ふ}まれた"
+    ],
+    "explanation": "The passive of the verb meaning to step on fits the painful event.",
+    "options": [
+      "{踏|ふ}まれた",
+      "{褒|ほ}められた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-002",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "バスの{中|なか}で{弟|おとうと}は{足|あし}を___。",
+    "answers": [
+      "{踏|ふ}まれた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{踏|ふ}む"
+  },
+  {
+    "id": "conjugation_choice-003",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{私|わたし}は{弟|おとうと}にカメラを___。",
+    "answers": [
+      "{壊|こわ}された"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{壊|こわ}す",
+    "options": [
+      "{壊|こわ}された",
+      "{壊|こわ}させた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-003",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{大切|たいせつ}な{時計|とけい}を{子供|こども}に___。",
+    "answers": [
+      "{壊|こわ}された"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{壊|こわ}す"
+  },
+  {
+    "id": "conjugation_choice-004",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{私|わたし}は{先生|せんせい}に{作文|さくぶん}を___。",
+    "answers": [
+      "{褒|ほ}められた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{褒|ほ}める",
+    "options": [
+      "{褒|ほ}められた",
+      "{褒|ほ}めさせた",
+      "{褒|ほ}めさせられた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-004",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{彼|かれ}は{社長|しゃちょう}に___ので、うれしかった。",
+    "answers": [
+      "{褒|ほ}められた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{褒|ほ}める"
+  },
+  {
+    "id": "conjugation_choice-005",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{私|わたし}は{妹|いもうと}に{手紙|てがみ}を___。",
+    "answers": [
+      "{読|よ}まれた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{読|よ}む",
+    "options": [
+      "{読|よ}まれた",
+      "{読|よ}ませた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-005",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{留守|るす}の{間|あいだ}に、{母|はは}にメールを___。",
+    "answers": [
+      "{読|よ}まれた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{読|よ}む"
+  },
+  {
+    "id": "conjugation_choice-006",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "かばんがない！ {留守|るす}の{間|あいだ}に、どろぼうに___ようだ。",
+    "answers": [
+      "{盗|ぬす}まれた"
+    ],
+    "explanation": "The missing bag was stolen, not wrapped.",
+    "options": [
+      "{盗|ぬす}まれた",
+      "{包|つつ}まれた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-006",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{電車|でんしゃ}でさいふを___。",
+    "answers": [
+      "{取|と}られた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{取|と}る"
+  },
+  {
+    "id": "conjugation_choice-007",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{公園|こうえん}で{蚊|か}に___。",
+    "answers": [
+      "{刺|さ}された"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{刺|さ}す",
+    "options": [
+      "{刺|さ}された",
+      "{刺|さ}させた",
+      "{刺|さ}させられた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-007",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{寝|ね}ている{間|あいだ}に{蚊|か}に___。",
+    "answers": [
+      "{刺|さ}された"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{刺|さ}す"
+  },
+  {
+    "id": "conjugation_choice-008",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{子供|こども}のころ、{私|わたし}は{兄|あに}に___。",
+    "answers": [
+      "いじめられた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "いじめる",
+    "options": [
+      "いじめられた",
+      "いじめさせた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-008",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{学校|がっこう}で{友達|ともだち}に___。",
+    "answers": [
+      "いじめられた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "いじめる"
+  },
+  {
+    "id": "conjugation_choice-009",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{作|つく}ったケーキを{弟|おとうと}に___。",
+    "answers": [
+      "{食|た}べられた"
+    ],
+    "explanation": "The speaker is upset that the cake was eaten.",
+    "options": [
+      "{食|た}べられた",
+      "{褒|ほ}められた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-009",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{昼寝|ひるね}をしている{間|あいだ}に、{犬|いぬ}にお{菓子|かし}を___。",
+    "answers": [
+      "{食|た}べられた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{食|た}べる"
+  },
+  {
+    "id": "conjugation_choice-010",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{私|わたし}は{警察|けいさつ}に___。",
+    "answers": [
+      "{見|み}つけられた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{見|み}つける",
+    "options": [
+      "{見|み}つけられた",
+      "{見|み}つけさせた",
+      "{見|み}つけさせられた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-010",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "{受|う}け{身|み} (passive)",
+    "prompt": "{逃|に}げた{犯人|はんにん}はすぐ{警察|けいさつ}に___。",
+    "answers": [
+      "{見|み}つけられた"
+    ],
+    "explanation": "Use the passive past: the subject experiences someone else’s action.",
+    "base": "{見|み}つける"
+  },
+  {
+    "id": "conjugation_choice-011",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{先生|せんせい}は{学生|がくせい}に{漢字|かんじ}を___。",
+    "answers": [
+      "{書|か}かせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{書|か}く",
+    "options": [
+      "{書|か}かせた",
+      "{書|か}かれた",
+      "{書|か}かせられた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-011",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{母|はは}は{弟|おとうと}に{手紙|てがみ}を___。",
+    "answers": [
+      "{書|か}かせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{書|か}く"
+  },
+  {
+    "id": "conjugation_choice-012",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{社長|しゃちょう}は{私|わたし}に{荷物|にもつ}を___。",
+    "answers": [
+      "{運|はこ}ばせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{運|はこ}ぶ",
+    "options": [
+      "{運|はこ}ばせた",
+      "{運|はこ}ばれた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-012",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{父|ちち}は{兄|あに}に{重|おも}い{荷物|にもつ}を___。",
+    "answers": [
+      "{運|はこ}ばせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{運|はこ}ぶ"
+  },
+  {
+    "id": "conjugation_choice-013",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{母|はは}は{子供|こども}に{薬|くすり}を___。",
+    "answers": [
+      "{飲|の}ませた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{飲|の}む",
+    "options": [
+      "{飲|の}ませた",
+      "{飲|の}まれた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-013",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{父|ちち}は{弟|おとうと}に{牛乳|ぎゅうにゅう}を___。",
+    "answers": [
+      "{飲|の}ませた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{飲|の}む"
+  },
+  {
+    "id": "conjugation_choice-014",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{先生|せんせい}は{私|わたし}たちに{単語|たんご}を___。",
+    "answers": [
+      "{覚|おぼ}えさせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{覚|おぼ}える",
+    "options": [
+      "{覚|おぼ}えさせた",
+      "{覚|おぼ}えられた",
+      "{覚|おぼ}えさせられた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-014",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{父|ちち}は{妹|いもうと}に{電話番号|でんわばんごう}を___。",
+    "answers": [
+      "{覚|おぼ}えさせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{覚|おぼ}える"
+  },
+  {
+    "id": "conjugation_choice-015",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{先生|せんせい}は{学生|がくせい}に{毎日|まいにち}___。",
+    "answers": [
+      "{練習|れんしゅう}させた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{練習|れんしゅう}する",
+    "options": [
+      "{練習|れんしゅう}させた",
+      "{練習|れんしゅう}された"
+    ]
+  },
+  {
+    "id": "conjugation_typed-015",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{母|はは}は{弟|おとうと}にピアノを___。",
+    "answers": [
+      "{練習|れんしゅう}させた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{練習|れんしゅう}する"
+  },
+  {
+    "id": "conjugation_choice-016",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{親|おや}は{子供|こども}に{部屋|へや}を___。",
+    "answers": [
+      "{掃除|そうじ}させた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{掃除|そうじ}する",
+    "options": [
+      "{掃除|そうじ}させた",
+      "{掃除|そうじ}された"
+    ]
+  },
+  {
+    "id": "conjugation_typed-016",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{店長|てんちょう}は{私|わたし}にトイレを___。",
+    "answers": [
+      "{掃除|そうじ}させた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{掃除|そうじ}する"
+  },
+  {
+    "id": "conjugation_choice-017",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{先生|せんせい}は{学生|がくせい}に{日本語|にほんご}を___。",
+    "answers": [
+      "{話|はな}させた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{話|はな}す",
+    "options": [
+      "{話|はな}させた",
+      "{話|はな}された",
+      "{話|はな}させられた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-017",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{社長|しゃちょう}は{同僚|どうりょう}に{英語|えいご}で___。",
+    "answers": [
+      "{話|はな}させた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{話|はな}す"
+  },
+  {
+    "id": "conjugation_choice-018",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{母|はは}は{妹|いもうと}に{晩|ばん}ご{飯|はん}を___。",
+    "answers": [
+      "{作|つく}らせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{作|つく}る",
+    "options": [
+      "{作|つく}らせた",
+      "{作|つく}られた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-018",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{父|ちち}は{弟|おとうと}にケーキを___。",
+    "answers": [
+      "{作|つく}らせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{作|つく}る"
+  },
+  {
+    "id": "conjugation_choice-019",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{母|はは}は{弟|おとうと}に{牛乳|ぎゅうにゅう}を___。",
+    "answers": [
+      "{買|か}わせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{買|か}う",
+    "options": [
+      "{買|か}わせた",
+      "{買|か}われた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-019",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{先生|せんせい}は{学生|がくせい}に{辞書|じしょ}を___。",
+    "answers": [
+      "{買|か}わせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{買|か}う"
+  },
+  {
+    "id": "conjugation_choice-020",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{先生|せんせい}は{学生|がくせい}に{言葉|ことば}の{意味|いみ}を___。",
+    "answers": [
+      "{調|しら}べさせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{調|しら}べる",
+    "options": [
+      "{調|しら}べさせた",
+      "{調|しら}べられた",
+      "{調|しら}べさせられた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-020",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "{使役|しえき} (causative)",
+    "prompt": "{社長|しゃちょう}は{私|わたし}に{会議|かいぎ}の{時間|じかん}を___。",
+    "answers": [
+      "{調|しら}べさせた"
+    ],
+    "explanation": "Use causative past: the subject makes or lets someone do something.",
+    "base": "{調|しら}べる"
+  },
+  {
+    "id": "conjugation_choice-021",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{私|わたし}は{兄|あに}に{重|おも}い{荷物|にもつ}を___。",
+    "answers": [
+      "{持|も}たせられた",
+      "{持|も}たされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{持|も}つ",
+    "options": [
+      "{持|も}たせられた",
+      "{持|も}たせた",
+      "{持|も}たれた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-021",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{弟|おとうと}は{父|ちち}にかばんを___。",
+    "answers": [
+      "{持|も}たせられた",
+      "{持|も}たされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{持|も}つ"
+  },
+  {
+    "id": "conjugation_choice-022",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{私|わたし}は{母|はは}に{皿|さら}を___。",
+    "answers": [
+      "{洗|あら}わせられた",
+      "{洗|あら}わされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{洗|あら}う",
+    "options": [
+      "{洗|あら}わせられた",
+      "{洗|あら}わせた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-022",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{昨日|きのう}、{妹|いもうと}は{父|ちち}に{車|くるま}を___。",
+    "answers": [
+      "{洗|あら}わせられた",
+      "{洗|あら}わされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{洗|あら}う"
+  },
+  {
+    "id": "conjugation_choice-023",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{子供|こども}のころ、{親|おや}に{嫌|きら}いな{野菜|やさい}を___。",
+    "answers": [
+      "{食|た}べさせられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{食|た}べる",
+    "options": [
+      "{食|た}べさせられた",
+      "{食|た}べさせた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-023",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "おなかがいっぱいなのに、{母|はは}にご{飯|はん}を___。",
+    "answers": [
+      "{食|た}べさせられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{食|た}べる"
+  },
+  {
+    "id": "conjugation_choice-024",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "バイトで{店長|てんちょう}に{夜|よる}{遅|おそ}くまで___。",
+    "answers": [
+      "{働|はたら}かせられた",
+      "{働|はたら}かされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{働|はたら}く",
+    "options": [
+      "{働|はたら}かせられた",
+      "{働|はたら}かせた",
+      "{働|はたら}かれた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-024",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{日曜日|にちようび}なのに、{社長|しゃちょう}に___。",
+    "answers": [
+      "{働|はたら}かせられた",
+      "{働|はたら}かされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{働|はたら}く"
+  },
+  {
+    "id": "conjugation_choice-025",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{子供|こども}のころ、{親|おや}にピアノを___。",
+    "answers": [
+      "{習|なら}わせられた",
+      "{習|なら}わされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{習|なら}う",
+    "options": [
+      "{習|なら}わせられた",
+      "{習|なら}わせた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-025",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{妹|いもうと}は{親|おや}に{英語|えいご}を___。",
+    "answers": [
+      "{習|なら}わせられた",
+      "{習|なら}わされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{習|なら}う"
+  },
+  {
+    "id": "conjugation_choice-026",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{先生|せんせい}に{長|なが}い{文|ぶん}を___。",
+    "answers": [
+      "ほんやくさせられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "ほんやくする",
+    "options": [
+      "ほんやくさせられた",
+      "ほんやくさせた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-026",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "バイトで{日本語|にほんご}の{手紙|てがみ}を___。",
+    "answers": [
+      "ほんやくさせられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "ほんやくする"
+  },
+  {
+    "id": "conjugation_choice-027",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{私|わたし}は{友達|ともだち}に{駅|えき}で{一時間|いちじかん}も___。",
+    "answers": [
+      "{待|ま}たせられた",
+      "{待|ま}たされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{待|ま}つ",
+    "options": [
+      "{待|ま}たせられた",
+      "{待|ま}たせた",
+      "{待|ま}たれた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-027",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{病院|びょういん}で{三時間|さんじかん}も___。",
+    "answers": [
+      "{待|ま}たせられた",
+      "{待|ま}たされた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{待|ま}つ"
+  },
+  {
+    "id": "conjugation_choice-028",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{母|はは}に{部屋|へや}を___。",
+    "answers": [
+      "{片付|かたづ}けさせられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{片付|かたづ}ける",
+    "options": [
+      "{片付|かたづ}けさせられた",
+      "{片付|かたづ}けさせた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-028",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{遊|あそ}びに{行|い}きたかったのに、{父|ちち}に{机|つくえ}の{上|うえ}を___。",
+    "answers": [
+      "{片付|かたづ}けさせられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{片付|かたづ}ける"
+  },
+  {
+    "id": "conjugation_choice-029",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{休|やす}みだったのに、{社長|しゃちょう}に{会社|かいしゃ}に___。",
+    "answers": [
+      "{来|こ}させられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{来|く}る",
+    "options": [
+      "{来|こ}させられた",
+      "{来|こ}させた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-029",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{病気|びょうき}だったのに、{先生|せんせい}に{学校|がっこう}に___。",
+    "answers": [
+      "{来|こ}させられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{来|く}る"
+  },
+  {
+    "id": "conjugation_choice-030",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{先生|せんせい}にみんなの{前|まえ}で___。",
+    "answers": [
+      "{話|はな}させられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{話|はな}す",
+    "options": [
+      "{話|はな}させられた",
+      "{話|はな}させた",
+      "{話|はな}された"
+    ]
+  },
+  {
+    "id": "conjugation_typed-030",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "{使役|しえき}{受|う}け{身|み} (causative-passive)",
+    "prompt": "{母|はは}に{電話|でんわ}で{日本語|にほんご}を___。",
+    "answers": [
+      "{話|はな}させられた"
+    ],
+    "explanation": "Use causative-passive past: someone was made to perform an action.",
+    "base": "{話|はな}す"
+  },
+  {
+    "id": "conjugation_choice-031",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{机|つくえ}の{上|うえ}に{書類|しょるい}が___あります。",
+    "answers": [
+      "{置|お}いて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{置|お}く",
+    "options": [
+      "{置|お}いて",
+      "{置|お}いた",
+      "{置|お}き"
+    ]
+  },
+  {
+    "id": "conjugation_typed-031",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{部屋|へや}の{中|なか}に{荷物|にもつ}が___ある。",
+    "answers": [
+      "{置|お}いて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{置|お}く"
+  },
+  {
+    "id": "conjugation_choice-032",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{会議|かいぎ}の{日|ひ}が{分|わ}かるように、{壁|かべ}にポスターが___あります。",
+    "answers": [
+      "{貼|は}って"
+    ],
+    "explanation": "A poster is put up, not wrapped.",
+    "options": [
+      "{貼|は}って",
+      "{包|つつ}んで"
+    ]
+  },
+  {
+    "id": "conjugation_typed-032",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "ドアに{紙|かみ}が___ある。",
+    "answers": [
+      "{貼|は}って"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{貼|は}る"
+  },
+  {
+    "id": "conjugation_choice-033",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "プレゼントがもう___あります。",
+    "answers": [
+      "{包|つつ}んで"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{包|つつ}む",
+    "options": [
+      "{包|つつ}んで",
+      "{包|つつ}んだ"
+    ]
+  },
+  {
+    "id": "conjugation_typed-033",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "お{返|かえ}しのプレゼントが___ある。",
+    "answers": [
+      "{包|つつ}んで"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{包|つつ}む"
+  },
+  {
+    "id": "conjugation_choice-034",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{部屋|へや}の{窓|まど}が___あります。",
+    "answers": [
+      "{開|あ}けて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{開|あ}ける",
+    "options": [
+      "{開|あ}けて",
+      "{開|あ}けた",
+      "{開|あ}け"
+    ]
+  },
+  {
+    "id": "conjugation_typed-034",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "お{客|きゃく}さんのためにドアが___ある。",
+    "answers": [
+      "{開|あ}けて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{開|あ}ける"
+  },
+  {
+    "id": "conjugation_choice-035",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{留守|るす}なので{窓|まど}が___あります。",
+    "answers": [
+      "{閉|し}めて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{閉|し}める",
+    "options": [
+      "{閉|し}めて",
+      "{閉|し}めた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-035",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{寒|さむ}いのでドアが___ある。",
+    "answers": [
+      "{閉|し}めて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{閉|し}める"
+  },
+  {
+    "id": "conjugation_choice-036",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{会議|かいぎ}のためにいすが___あります。",
+    "answers": [
+      "{並|なら}べて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{並|なら}べる",
+    "options": [
+      "{並|なら}べて",
+      "{並|なら}べた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-036",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{机|つくえ}の{上|うえ}にお{皿|さら}が___ある。",
+    "answers": [
+      "{並|なら}べて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{並|なら}べる"
+  },
+  {
+    "id": "conjugation_choice-037",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{冷蔵庫|れいぞうこ}に{飲|の}み{物|もの}が___あります。",
+    "answers": [
+      "{入|い}れて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{入|い}れる",
+    "options": [
+      "{入|い}れて",
+      "{入|い}れた",
+      "{入|い}れ"
+    ]
+  },
+  {
+    "id": "conjugation_typed-037",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "かばんに{教科書|きょうかしょ}が___ある。",
+    "answers": [
+      "{入|い}れて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{入|い}れる"
+  },
+  {
+    "id": "conjugation_choice-038",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{黒板|こくばん}に{宿題|しゅくだい}が___あります。",
+    "answers": [
+      "{書|か}いて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{書|か}く",
+    "options": [
+      "{書|か}いて",
+      "{書|か}いた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-038",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{紙|かみ}に{名前|なまえ}が___ある。",
+    "answers": [
+      "{書|か}いて"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{書|か}く"
+  },
+  {
+    "id": "conjugation_choice-039",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "パーティーのためにプレゼントが___あります。",
+    "answers": [
+      "{買|か}って"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{買|か}う",
+    "options": [
+      "{買|か}って",
+      "{買|か}った"
+    ]
+  },
+  {
+    "id": "conjugation_typed-039",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{晩|ばん}ご{飯|はん}のために{野菜|やさい}が___ある。",
+    "answers": [
+      "{買|か}って"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{買|か}う"
+  },
+  {
+    "id": "conjugation_choice-040",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "みんなの{昼|ひる}ご{飯|はん}が___あります。",
+    "answers": [
+      "{作|つく}って"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{作|つく}る",
+    "options": [
+      "{作|つく}って",
+      "{作|つく}った",
+      "{作|つく}り"
+    ]
+  },
+  {
+    "id": "conjugation_typed-040",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "{誕生日|たんじょうび}のためにケーキが___ある。",
+    "answers": [
+      "{作|つく}って"
+    ],
+    "explanation": "Use the te-form before ある to express a prepared state.",
+    "base": "{作|つく}る"
+  },
+  {
+    "id": "conjugation_choice-041",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{日本|にほん}に{着|つ}いたら、すぐホストファミリーに___ほしい。",
+    "answers": [
+      "{連絡|れんらく}して"
+    ],
+    "explanation": "Contacting the host family fits the context.",
+    "options": [
+      "{連絡|れんらく}して",
+      "{我慢|がまん}して"
+    ]
+  },
+  {
+    "id": "conjugation_typed-041",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{妹|いもうと}に{毎日|まいにち}___ほしいです。",
+    "answers": [
+      "{連絡|れんらく}して"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{連絡|れんらく}する"
+  },
+  {
+    "id": "conjugation_choice-042",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{弟|おとうと}に{掃除|そうじ}を___ほしい。",
+    "answers": [
+      "{手伝|てつだ}って"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{手伝|てつだ}う",
+    "options": [
+      "{手伝|てつだ}って",
+      "{手伝|てつだ}わせて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-042",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{友達|ともだち}に{宿題|しゅくだい}を___ほしいです。",
+    "answers": [
+      "{手伝|てつだ}って"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{手伝|てつだ}う"
+  },
+  {
+    "id": "conjugation_choice-043",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{先生|せんせい}に{昔|むかし}のことを___ほしい。",
+    "answers": [
+      "{話|はな}して"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{話|はな}す",
+    "options": [
+      "{話|はな}して",
+      "{話|はな}させて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-043",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{父|ちち}に{若|わか}いころのことを___ほしいです。",
+    "answers": [
+      "{話|はな}して"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{話|はな}す"
+  },
+  {
+    "id": "conjugation_choice-044",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{子供|こども}にもう{少|すこ}し{早|はや}く___ほしい。",
+    "answers": [
+      "{起|お}きて"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{起|お}きる",
+    "options": [
+      "{起|お}きて",
+      "{起|お}きさせて",
+      "{起|お}きられて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-044",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{兄|あに}に{七時|しちじ}までに___ほしいです。",
+    "answers": [
+      "{起|お}きて"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{起|お}きる"
+  },
+  {
+    "id": "conjugation_choice-045",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{夫|おっと}に{早|はや}く___ほしい。",
+    "answers": [
+      "{帰|かえ}って"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{帰|かえ}る",
+    "options": [
+      "{帰|かえ}って",
+      "{帰|かえ}らせて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-045",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{弟|おとうと}に{夜|よる}{八時|はちじ}までに___ほしいです。",
+    "answers": [
+      "{帰|かえ}って"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{帰|かえ}る"
+  },
+  {
+    "id": "conjugation_choice-046",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{彼女|かのじょ}に{勉強|べんきょう}を___ほしい。",
+    "answers": [
+      "{続|つづ}けて"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{続|つづ}ける",
+    "options": [
+      "{続|つづ}けて",
+      "{続|つづ}けさせて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-046",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{妹|いもうと}にピアノの{練習|れんしゅう}を___ほしいです。",
+    "answers": [
+      "{続|つづ}けて"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{続|つづ}ける"
+  },
+  {
+    "id": "conjugation_choice-047",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{友達|ともだち}にもう{少|すこ}し___ほしい。",
+    "answers": [
+      "{待|ま}って"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{待|ま}つ",
+    "options": [
+      "{待|ま}って",
+      "{待|ま}たせて",
+      "{待|ま}たれて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-047",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{先生|せんせい}に{私|わたし}が{答|こた}えるまで___ほしいです。",
+    "answers": [
+      "{待|ま}って"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{待|ま}つ"
+  },
+  {
+    "id": "conjugation_choice-048",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{子供|こども}に{自分|じぶん}の{部屋|へや}を___ほしい。",
+    "answers": [
+      "{掃除|そうじ}して"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{掃除|そうじ}する",
+    "options": [
+      "{掃除|そうじ}して",
+      "{掃除|そうじ}させて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-048",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{同僚|どうりょう}に{机|つくえ}の{上|うえ}を___ほしいです。",
+    "answers": [
+      "{掃除|そうじ}して"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{掃除|そうじ}する"
+  },
+  {
+    "id": "conjugation_choice-049",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{父|ちち}に{写真|しゃしん}を___ほしい。",
+    "answers": [
+      "{送|おく}って"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{送|おく}る",
+    "options": [
+      "{送|おく}って",
+      "{送|おく}らせて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-049",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{友達|ともだち}にメールを___ほしいです。",
+    "answers": [
+      "{送|おく}って"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{送|おく}る"
+  },
+  {
+    "id": "conjugation_choice-050",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{子供|こども}にすぐ___ほしい。",
+    "answers": [
+      "{着替|きが}えて"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{着替|きが}える",
+    "options": [
+      "{着替|きが}えて",
+      "{着替|きが}えさせて",
+      "{着替|きが}えられて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-050",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "{弟|おとうと}に{出|で}かける{前|まえ}に___ほしいです。",
+    "answers": [
+      "{着替|きが}えて"
+    ],
+    "explanation": "Use the ordinary te-form before ほしい to say you want someone to do something.",
+    "base": "{着替|きが}える"
+  },
+  {
+    "id": "conjugation_choice-051",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "___、{終電|しゅうでん}に{間|ま}に{合|あ}うかもしれない。もう{時間|じかん}がないよ。",
+    "answers": [
+      "{急|いそ}げば"
+    ],
+    "explanation": "Hurrying rather than resting may help you catch the last train.",
+    "options": [
+      "{急|いそ}げば",
+      "{休|やす}めば"
+    ]
+  },
+  {
+    "id": "conjugation_typed-051",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "___、クラスに{間|ま}に{合|あ}うかもしれない。",
+    "answers": [
+      "{急|いそ}げば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{急|いそ}ぐ"
+  },
+  {
+    "id": "conjugation_choice-052",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{薬|くすり}を___、{元気|げんき}になりますよ。",
+    "answers": [
+      "{飲|の}めば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{飲|の}む",
+    "options": [
+      "{飲|の}めば",
+      "{飲|の}んでも"
+    ]
+  },
+  {
+    "id": "conjugation_typed-052",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{水|みず}を___、{少|すこ}し{元気|げんき}になるかもしれない。",
+    "answers": [
+      "{飲|の}めば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{飲|の}む"
+  },
+  {
+    "id": "conjugation_choice-053",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{毎日|まいにち}___、{上手|じょうず}になります。",
+    "answers": [
+      "{練習|れんしゅう}すれば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{練習|れんしゅう}する",
+    "options": [
+      "{練習|れんしゅう}すれば",
+      "{練習|れんしゅう}しても"
+    ]
+  },
+  {
+    "id": "conjugation_typed-053",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "もっと___、{試合|しあい}に{勝|か}てるかもしれない。",
+    "answers": [
+      "{練習|れんしゅう}すれば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{練習|れんしゅう}する"
+  },
+  {
+    "id": "conjugation_choice-054",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{財布|さいふ}を{盗|ぬす}まれたら、すぐ{警察|けいさつ}に___ほうがいい。",
+    "answers": [
+      "{連絡|れんらく}した"
+    ],
+    "explanation": "Contact the police rather than sympathizing with them.",
+    "options": [
+      "{連絡|れんらく}した",
+      "{同情|どうじょう}した"
+    ]
+  },
+  {
+    "id": "conjugation_typed-054",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{警察|けいさつ}に___、{助|たす}けてもらえるかもしれない。",
+    "answers": [
+      "{行|い}けば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{行|い}く"
+  },
+  {
+    "id": "conjugation_choice-055",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "この{書類|しょるい}を___、{答|こた}えが{分|わ}かります。",
+    "answers": [
+      "{読|よ}めば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{読|よ}む",
+    "options": [
+      "{読|よ}めば",
+      "{読|よ}んでも"
+    ]
+  },
+  {
+    "id": "conjugation_typed-055",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{手紙|てがみ}を___、{彼|かれ}の{気持|きも}ちが{分|わ}かる。",
+    "answers": [
+      "{読|よ}めば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{読|よ}む"
+  },
+  {
+    "id": "conjugation_choice-056",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{先生|せんせい}に___、{分|わ}かるかもしれません。",
+    "answers": [
+      "{聞|き}けば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{聞|き}く",
+    "options": [
+      "{聞|き}けば",
+      "{聞|き}いても"
+    ]
+  },
+  {
+    "id": "conjugation_typed-056",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "ホストファミリーに___、{道|みち}が{分|わ}かるよ。",
+    "answers": [
+      "{聞|き}けば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{聞|き}く"
+  },
+  {
+    "id": "conjugation_choice-057",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{野菜|やさい}を___、{体|からだ}にいいですよ。",
+    "answers": [
+      "{食|た}べれば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{食|た}べる",
+    "options": [
+      "{食|た}べれば",
+      "{食|た}べても",
+      "{食|た}べた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-057",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "もう{少|すこ}し___、おなかがいっぱいになるよ。",
+    "answers": [
+      "{食|た}べれば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{食|た}べる"
+  },
+  {
+    "id": "conjugation_choice-058",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "もう{少|すこ}し___、{雨|あめ}がやむかもしれない。",
+    "answers": [
+      "{待|ま}てば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{待|ま}つ",
+    "options": [
+      "{待|ま}てば",
+      "{待|ま}っても"
+    ]
+  },
+  {
+    "id": "conjugation_typed-058",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "ここで___、{友達|ともだち}が{来|く}るかもしれない。",
+    "answers": [
+      "{待|ま}てば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{待|ま}つ"
+  },
+  {
+    "id": "conjugation_choice-059",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{早|はや}く___、{明日|あした}{元気|げんき}になります。",
+    "answers": [
+      "{寝|ね}れば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{寝|ね}る",
+    "options": [
+      "{寝|ね}れば",
+      "{寝|ね}ても"
+    ]
+  },
+  {
+    "id": "conjugation_typed-059",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "もう{少|すこ}し___、{疲|つか}れが{取|と}れるかもしれない。",
+    "answers": [
+      "{寝|ね}れば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{寝|ね}る"
+  },
+  {
+    "id": "conjugation_choice-060",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "{辞書|じしょ}で___、{意味|いみ}が{分|わ}かります。",
+    "answers": [
+      "{調|しら}べれば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{調|しら}べる",
+    "options": [
+      "{調|しら}べれば",
+      "{調|しら}べても",
+      "{調|しら}べた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-060",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "インターネットで___、{電車|でんしゃ}の{時間|じかん}が{分|わ}かる。",
+    "answers": [
+      "{調|しら}べれば"
+    ],
+    "explanation": "Use the conditional ば form.",
+    "base": "{調|しら}べる"
+  },
+  {
+    "id": "conjugation_choice-061",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{名前|なまえ}をここに___。",
+    "answers": [
+      "{書|か}きなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{書|か}く",
+    "options": [
+      "{書|か}きなさい",
+      "{書|か}く",
+      "{書|か}いた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-061",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{答|こた}えを{日本語|にほんご}で___。",
+    "answers": [
+      "{書|か}きなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{書|か}く"
+  },
+  {
+    "id": "conjugation_choice-062",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{明日|あした}は{早|はや}く___。",
+    "answers": [
+      "{起|お}きなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{起|お}きる",
+    "options": [
+      "{起|お}きなさい",
+      "{起|お}きる"
+    ]
+  },
+  {
+    "id": "conjugation_typed-062",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{朝|あさ}{七時|しちじ}までに___。",
+    "answers": [
+      "{起|お}きなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{起|お}きる"
+  },
+  {
+    "id": "conjugation_choice-063",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{野菜|やさい}も___。",
+    "answers": [
+      "{食|た}べなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{食|た}べる",
+    "options": [
+      "{食|た}べなさい",
+      "{食|た}べる"
+    ]
+  },
+  {
+    "id": "conjugation_typed-063",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{冷|つめ}たくなる{前|まえ}に___。",
+    "answers": [
+      "{食|た}べなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{食|た}べる"
+  },
+  {
+    "id": "conjugation_choice-064",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{部屋|へや}を___。",
+    "answers": [
+      "{掃除|そうじ}しなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{掃除|そうじ}する",
+    "options": [
+      "{掃除|そうじ}しなさい",
+      "{掃除|そうじ}する",
+      "{掃除|そうじ}した"
+    ]
+  },
+  {
+    "id": "conjugation_typed-064",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{客|きゃく}が{来|く}るまでにトイレを___。",
+    "answers": [
+      "{掃除|そうじ}しなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{掃除|そうじ}する"
+  },
+  {
+    "id": "conjugation_choice-065",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "この{書類|しょるい}を___。",
+    "answers": [
+      "{読|よ}みなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{読|よ}む",
+    "options": [
+      "{読|よ}みなさい",
+      "{読|よ}む"
+    ]
+  },
+  {
+    "id": "conjugation_typed-065",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{先生|せんせい}の{手紙|てがみ}を___。",
+    "answers": [
+      "{読|よ}みなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{読|よ}む"
+  },
+  {
+    "id": "conjugation_choice-066",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{夜|よる}{八時|はちじ}までに___。",
+    "answers": [
+      "{帰|かえ}りなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{帰|かえ}る",
+    "options": [
+      "{帰|かえ}りなさい",
+      "{帰|かえ}る"
+    ]
+  },
+  {
+    "id": "conjugation_typed-066",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{雨|あめ}が{降|ふ}る{前|まえ}に___。",
+    "answers": [
+      "{帰|かえ}りなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{帰|かえ}る"
+  },
+  {
+    "id": "conjugation_choice-067",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "ここで___。",
+    "answers": [
+      "{待|ま}ちなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{待|ま}つ",
+    "options": [
+      "{待|ま}ちなさい",
+      "{待|ま}つ",
+      "{待|ま}った"
+    ]
+  },
+  {
+    "id": "conjugation_typed-067",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{私|わたし}が{戻|もど}ってくるまで___。",
+    "answers": [
+      "{待|ま}ちなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{待|ま}つ"
+  },
+  {
+    "id": "conjugation_choice-068",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{明日|あした}も{学校|がっこう}に___。",
+    "answers": [
+      "{来|き}なさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{来|く}る",
+    "options": [
+      "{来|き}なさい",
+      "{来|く}る"
+    ]
+  },
+  {
+    "id": "conjugation_typed-068",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{会議|かいぎ}の{前|まえ}に{会社|かいしゃ}に___。",
+    "answers": [
+      "{来|き}なさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{来|く}る"
+  },
+  {
+    "id": "conjugation_choice-069",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "もっと{大|おお}きな{声|こえ}で___。",
+    "answers": [
+      "{話|はな}しなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{話|はな}す",
+    "options": [
+      "{話|はな}しなさい",
+      "{話|はな}す"
+    ]
+  },
+  {
+    "id": "conjugation_typed-069",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "クラスでは{日本語|にほんご}で___。",
+    "answers": [
+      "{話|はな}しなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{話|はな}す"
+  },
+  {
+    "id": "conjugation_choice-070",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{机|つくえ}の{上|うえ}を___。",
+    "answers": [
+      "{片付|かたづ}けなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{片付|かたづ}ける",
+    "options": [
+      "{片付|かたづ}けなさい",
+      "{片付|かたづ}ける",
+      "{片付|かたづ}けた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-070",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "{遊|あそ}びに{行|い}く{前|まえ}に{部屋|へや}を___。",
+    "answers": [
+      "{片付|かたづ}けなさい"
+    ],
+    "explanation": "A command uses the masu-stem followed by なさい.",
+    "base": "{片付|かたづ}ける"
+  },
+  {
+    "id": "conjugation_choice-071",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "___、{終電|しゅうでん}に{間|ま}に{合|あ}わないだろう。",
+    "answers": [
+      "{急|いそ}いでも"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{急|いそ}ぐ",
+    "options": [
+      "{急|いそ}いでも",
+      "{急|いそ}げば",
+      "{急|いそ}いだ"
+    ]
+  },
+  {
+    "id": "conjugation_typed-071",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "___、もう{会議|かいぎ}には{間|ま}に{合|あ}わない。",
+    "answers": [
+      "{急|いそ}いでも"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{急|いそ}ぐ"
+  },
+  {
+    "id": "conjugation_choice-072",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "どんなに___、うまくできない。",
+    "answers": [
+      "{練習|れんしゅう}しても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{練習|れんしゅう}する",
+    "options": [
+      "{練習|れんしゅう}しても",
+      "{練習|れんしゅう}すれば"
+    ]
+  },
+  {
+    "id": "conjugation_typed-072",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{毎日|まいにち}___、すぐには{上手|じょうず}にならない。",
+    "answers": [
+      "{練習|れんしゅう}しても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{練習|れんしゅう}する"
+  },
+  {
+    "id": "conjugation_choice-073",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{先生|せんせい}に___、たぶん{答|こた}えてくれない。",
+    "answers": [
+      "{聞|き}いても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{聞|き}く",
+    "options": [
+      "{聞|き}いても",
+      "{聞|き}けば"
+    ]
+  },
+  {
+    "id": "conjugation_typed-073",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{何度|なんど}___、{分|わ}からないかもしれない。",
+    "answers": [
+      "{聞|き}いても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{聞|き}く"
+  },
+  {
+    "id": "conjugation_choice-074",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "どんなに___、{疲|つか}れが{取|と}れない。",
+    "answers": [
+      "{寝|ね}ても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{寝|ね}る",
+    "options": [
+      "{寝|ね}ても",
+      "{寝|ね}れば",
+      "{寝|ね}た"
+    ]
+  },
+  {
+    "id": "conjugation_typed-074",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "たくさん___、まだ{眠|ねむ}い。",
+    "answers": [
+      "{寝|ね}ても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{寝|ね}る"
+  },
+  {
+    "id": "conjugation_choice-075",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "たくさん___、すぐおなかがすく。",
+    "answers": [
+      "{食|た}べても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{食|た}べる",
+    "options": [
+      "{食|た}べても",
+      "{食|た}べれば"
+    ]
+  },
+  {
+    "id": "conjugation_typed-075",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "これを___、おなかがいっぱいにならない。",
+    "answers": [
+      "{食|た}べても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{食|た}べる"
+  },
+  {
+    "id": "conjugation_choice-076",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{駅|えき}に___、もう{電車|でんしゃ}はないよ。",
+    "answers": [
+      "{行|い}っても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{行|い}く",
+    "options": [
+      "{行|い}っても",
+      "{行|い}けば"
+    ]
+  },
+  {
+    "id": "conjugation_typed-076",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{今|いま}{学校|がっこう}に___、{先生|せんせい}はいないと{思|おも}う。",
+    "answers": [
+      "{行|い}っても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{行|い}く"
+  },
+  {
+    "id": "conjugation_choice-077",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{辞書|じしょ}で___、{意味|いみ}が{分|わ}からなかった。",
+    "answers": [
+      "{調|しら}べても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{調|しら}べる",
+    "options": [
+      "{調|しら}べても",
+      "{調|しら}べれば",
+      "{調|しら}べた"
+    ]
+  },
+  {
+    "id": "conjugation_typed-077",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "いくら___、{答|こた}えが{見|み}つからない。",
+    "answers": [
+      "{調|しら}べても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{調|しら}べる"
+  },
+  {
+    "id": "conjugation_choice-078",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{一時間|いちじかん}___、バスが{来|こ}ない。",
+    "answers": [
+      "{待|ま}っても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{待|ま}つ",
+    "options": [
+      "{待|ま}っても",
+      "{待|ま}てば"
+    ]
+  },
+  {
+    "id": "conjugation_typed-078",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "ここで___、{彼|かれ}は{来|こ}ないよ。",
+    "answers": [
+      "{待|ま}っても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{待|ま}つ"
+  },
+  {
+    "id": "conjugation_choice-079",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{薬|くすり}を___、{元気|げんき}にならない。",
+    "answers": [
+      "{飲|の}んでも"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{飲|の}む",
+    "options": [
+      "{飲|の}んでも",
+      "{飲|の}めば"
+    ]
+  },
+  {
+    "id": "conjugation_typed-079",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "コーヒーを___、まだ{眠|ねむ}い。",
+    "answers": [
+      "{飲|の}んでも"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{飲|の}む"
+  },
+  {
+    "id": "conjugation_choice-080",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{彼|かれ}と___、{気持|きも}ちは{変|か}わらないと{思|おも}う。",
+    "answers": [
+      "{話|はな}しても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{話|はな}す",
+    "options": [
+      "{話|はな}しても",
+      "{話|はな}せば",
+      "{話|はな}した"
+    ]
+  },
+  {
+    "id": "conjugation_typed-080",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "{何度|なんど}___、{私|わたし}の{考|かんが}えを{分|わ}かってくれない。",
+    "answers": [
+      "{話|はな}しても"
+    ],
+    "explanation": "Use the te-form + も to express even if.",
+    "base": "{話|はな}す"
+  },
+  {
+    "id": "conjugation_choice-081",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "このアプリの___{方|かた}を{教|おし}えてください。メッセージを{送|おく}りたいんです。",
+    "answers": [
+      "{使|つか}い"
+    ],
+    "explanation": "Choose the stem of the verb meaning to use.",
+    "options": [
+      "{使|つか}い",
+      "{洗|あら}い"
+    ]
+  },
+  {
+    "id": "conjugation_typed-081",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "このパソコンの___{方|かた}が{分|わ}かりません。",
+    "answers": [
+      "{使|つか}い"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{使|つか}う"
+  },
+  {
+    "id": "conjugation_choice-082",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{漢字|かんじ}の___{方|かた}を{教|おし}えてください。",
+    "answers": [
+      "{覚|おぼ}え"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{覚|おぼ}える",
+    "options": [
+      "{覚|おぼ}え",
+      "{覚|おぼ}える"
+    ]
+  },
+  {
+    "id": "conjugation_typed-082",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{単語|たんご}のいい___{方|かた}はありますか。",
+    "answers": [
+      "{覚|おぼ}え"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{覚|おぼ}える"
+  },
+  {
+    "id": "conjugation_choice-083",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "この{料理|りょうり}の___{方|かた}が{分|わ}からない。",
+    "answers": [
+      "{作|つく}り"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{作|つく}る",
+    "options": [
+      "{作|つく}り",
+      "{作|つく}る"
+    ]
+  },
+  {
+    "id": "conjugation_typed-083",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "ケーキの___{方|かた}を{母|はは}に{教|おし}えてもらった。",
+    "answers": [
+      "{作|つく}り"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{作|つく}る"
+  },
+  {
+    "id": "conjugation_choice-084",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "この{漢字|かんじ}の___{方|かた}を{忘|わす}れた。",
+    "answers": [
+      "{書|か}き"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{書|か}く",
+    "options": [
+      "{書|か}き",
+      "{書|か}く",
+      "{書|か}いて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-084",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{手紙|てがみ}の___{方|かた}を{先生|せんせい}に{聞|き}いた。",
+    "answers": [
+      "{書|か}き"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{書|か}く"
+  },
+  {
+    "id": "conjugation_choice-085",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "この{漢字|かんじ}の___{方|かた}が{難|むずか}しい。",
+    "answers": [
+      "{読|よ}み"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{読|よ}む",
+    "options": [
+      "{読|よ}み",
+      "{読|よ}む"
+    ]
+  },
+  {
+    "id": "conjugation_typed-085",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "この{名前|なまえ}の___{方|かた}を{教|おし}えてください。",
+    "answers": [
+      "{読|よ}み"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{読|よ}む"
+  },
+  {
+    "id": "conjugation_choice-086",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{駅|えき}への___{方|かた}を{教|おし}えてください。",
+    "answers": [
+      "{行|い}き"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{行|い}く",
+    "options": [
+      "{行|い}き",
+      "{行|い}く"
+    ]
+  },
+  {
+    "id": "conjugation_typed-086",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{大学|だいがく}への___{方|かた}が{分|わ}からない。",
+    "answers": [
+      "{行|い}き"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{行|い}く"
+  },
+  {
+    "id": "conjugation_choice-087",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{魚|さかな}の___{方|かた}を{見|み}ていた。",
+    "answers": [
+      "{泳|およ}ぎ"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{泳|およ}ぐ",
+    "options": [
+      "{泳|およ}ぎ",
+      "{泳|およ}ぐ",
+      "{泳|およ}いで"
+    ]
+  },
+  {
+    "id": "conjugation_typed-087",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{子供|こども}に___{方|かた}を{教|おし}えてあげた。",
+    "answers": [
+      "{泳|およ}ぎ"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{泳|およ}ぐ"
+  },
+  {
+    "id": "conjugation_choice-088",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{彼|かれ}の___{方|かた}は{先生|せんせい}のようだ。",
+    "answers": [
+      "{話|はな}し"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{話|はな}す",
+    "options": [
+      "{話|はな}し",
+      "{話|はな}す"
+    ]
+  },
+  {
+    "id": "conjugation_typed-088",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{彼女|かのじょ}の___{方|かた}はとても{分|わ}かりやすい。",
+    "answers": [
+      "{話|はな}し"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{話|はな}す"
+  },
+  {
+    "id": "conjugation_choice-089",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "お{金|かね}の___{方|かた}が{分|わ}からない。",
+    "answers": [
+      "{払|はら}い"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{払|はら}う",
+    "options": [
+      "{払|はら}い",
+      "{払|はら}う"
+    ]
+  },
+  {
+    "id": "conjugation_typed-089",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "このアプリでのお{金|かね}の___{方|かた}を{教|おし}えてください。",
+    "answers": [
+      "{払|はら}い"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{払|はら}う"
+  },
+  {
+    "id": "conjugation_choice-090",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{電車|でんしゃ}の___{方|かた}を{教|おし}えてください。",
+    "answers": [
+      "{乗|の}り"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{乗|の}る",
+    "options": [
+      "{乗|の}り",
+      "{乗|の}る",
+      "{乗|の}って"
+    ]
+  },
+  {
+    "id": "conjugation_typed-090",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜{方|かた} (method)",
+    "prompt": "{日本|にほん}のバスの___{方|かた}が{分|わ}からなかった。",
+    "answers": [
+      "{乗|の}り"
+    ],
+    "explanation": "Use the masu-stem + {方|かた} to express a method.",
+    "base": "{乗|の}る"
+  },
+  {
+    "id": "conjugation_choice-091",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "Adjective + する",
+    "prompt": "テレビの{音|おと}をもう{少|すこ}し___してください。",
+    "answers": [
+      "{小|ちい}さく"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{小|ちい}さい",
+    "options": [
+      "{小|ちい}さく",
+      "{小|ちい}さい",
+      "{小|ちい}さに"
+    ]
+  },
+  {
+    "id": "conjugation_typed-091",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "Adjective + する",
+    "prompt": "{音|おと}を___してほしい。",
+    "answers": [
+      "{小|ちい}さく"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{小|ちい}さい"
+  },
+  {
+    "id": "conjugation_choice-092",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "Adjective + する",
+    "prompt": "{水|みず}を___しなければいけません。",
+    "answers": [
+      "{大切|たいせつ}に"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{大切|たいせつ}だ",
+    "options": [
+      "{大切|たいせつ}に",
+      "{大切|たいせつ}く"
+    ]
+  },
+  {
+    "id": "conjugation_typed-092",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "Adjective + する",
+    "prompt": "{家族|かぞく}を___してほしい。",
+    "answers": [
+      "{大切|たいせつ}に"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{大切|たいせつ}だ"
+  },
+  {
+    "id": "conjugation_choice-093",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "Adjective + する",
+    "prompt": "{部屋|へや}を___してください。",
+    "answers": [
+      "きれいに"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "きれいだ",
+    "options": [
+      "きれいに",
+      "きれいく"
+    ]
+  },
+  {
+    "id": "conjugation_typed-093",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "Adjective + する",
+    "prompt": "{会議|かいぎ}の{部屋|へや}を___しておいた。",
+    "answers": [
+      "きれいに"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "きれいだ"
+  },
+  {
+    "id": "conjugation_choice-094",
+    "kind": "conjugation_choice",
+    "lesson": 21,
+    "topic": "〜ないでほしい",
+    "prompt": "{友達|ともだち}に{約束|やくそく}を___ほしい。",
+    "answers": [
+      "{忘|わす}れないで"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{忘|わす}れる",
+    "options": [
+      "{忘|わす}れないで",
+      "{忘|わす}れなくて",
+      "{忘|わす}れて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-094",
+    "kind": "conjugation_typed",
+    "lesson": 21,
+    "topic": "〜ないでほしい",
+    "prompt": "{先生|せんせい}に{私|わたし}の{名前|なまえ}を___ほしい。",
+    "answers": [
+      "{忘|わす}れないで"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{忘|わす}れる"
+  },
+  {
+    "id": "conjugation_choice-095",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "Causative + てくれる",
+    "prompt": "{親|おや}は{私|わたし}に{一人暮|ひとりぐ}らしを___くれた。",
+    "answers": [
+      "させて"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "する",
+    "options": [
+      "させて",
+      "して"
+    ]
+  },
+  {
+    "id": "conjugation_typed-095",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "Causative + てくれる",
+    "prompt": "{先生|せんせい}は{私|わたし}に{自分|じぶん}で{研究|けんきゅう}を___くれた。",
+    "answers": [
+      "させて"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "する"
+  },
+  {
+    "id": "conjugation_choice-096",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "Causative + てもらう",
+    "prompt": "{先生|せんせい}に{早|はや}く___もらった。",
+    "answers": [
+      "{帰|かえ}らせて"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{帰|かえ}る",
+    "options": [
+      "{帰|かえ}らせて",
+      "{帰|かえ}って"
+    ]
+  },
+  {
+    "id": "conjugation_typed-096",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "Causative + てもらう",
+    "prompt": "{社長|しゃちょう}に{今日|きょう}は{早|はや}く___もらった。",
+    "answers": [
+      "{帰|かえ}らせて"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{帰|かえ}る"
+  },
+  {
+    "id": "conjugation_choice-097",
+    "kind": "conjugation_choice",
+    "lesson": 22,
+    "topic": "〜のに (past fact)",
+    "prompt": "{昨日|きのう}{約束|やくそく}を___のに、{彼|かれ}は{来|こ}なかった。",
+    "answers": [
+      "した"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "する",
+    "options": [
+      "した",
+      "して",
+      "すれば"
+    ]
+  },
+  {
+    "id": "conjugation_typed-097",
+    "kind": "conjugation_typed",
+    "lesson": 22,
+    "topic": "〜のに (past fact)",
+    "prompt": "{先週|せんしゅう}{約束|やくそく}を___のに、{彼女|かのじょ}は{忘|わす}れていた。",
+    "answers": [
+      "した"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "する"
+  },
+  {
+    "id": "conjugation_choice-098",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ことにする (negative)",
+    "prompt": "もっと{勉強|べんきょう}したいので、{試験|しけん}までゲームを___ことにした。",
+    "answers": [
+      "しない"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "する",
+    "options": [
+      "しない",
+      "しなくて"
+    ]
+  },
+  {
+    "id": "conjugation_typed-098",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ことにする (negative)",
+    "prompt": "{早|はや}く{寝|ね}たいので、{夜|よる}はゲームを___ことにしている。",
+    "answers": [
+      "しない"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "する"
+  },
+  {
+    "id": "conjugation_choice-099",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても (adjective)",
+    "prompt": "いくら___も、{気|き}に{入|い}ったら{買|か}う。",
+    "answers": [
+      "{高|たか}くて"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{高|たか}い",
+    "options": [
+      "{高|たか}くて",
+      "{高|たか}い"
+    ]
+  },
+  {
+    "id": "conjugation_typed-099",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても (adjective)",
+    "prompt": "どんなに___も、その{書類|しょるい}を{買|か}いたい。",
+    "answers": [
+      "{高|たか}くて"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{高|たか}い"
+  },
+  {
+    "id": "conjugation_choice-100",
+    "kind": "conjugation_choice",
+    "lesson": 23,
+    "topic": "〜ても (na-adjective)",
+    "prompt": "どんなに___も、{行|い}きます。",
+    "answers": [
+      "{不便|ふべん}で"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{不便|ふべん}だ",
+    "options": [
+      "{不便|ふべん}で",
+      "{不便|ふべん}に",
+      "{不便|ふべん}だ"
+    ]
+  },
+  {
+    "id": "conjugation_typed-100",
+    "kind": "conjugation_typed",
+    "lesson": 23,
+    "topic": "〜ても (na-adjective)",
+    "prompt": "{交通|こうつう}が___も、この{大学|だいがく}に{通|かよ}うつもりです。",
+    "answers": [
+      "{不便|ふべん}で"
+    ],
+    "explanation": "Apply the indicated grammar pattern to the supplied base form.",
+    "base": "{不便|ふべん}だ"
+  },
+  {
+    "id": "translation-001",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "Passive",
+    "prompt": "While I was sleeping, my younger brother ate my cake.",
+    "answers": [
+      "{寝|ね}ている{間|あいだ}に、{弟|おとうと}にケーキを{食|た}べられました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "たべられ"
+      ],
+      "slots": [
+        [
+          "ねているあいだに",
+          "ねていたあいだに"
+        ],
+        [
+          "おとうとに"
+        ],
+        [
+          "ケーキを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-002",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "Passive",
+    "prompt": "A thief stole my wallet while I was away.",
+    "answers": [
+      "{留守|るす}の{間|あいだ}に、どろぼうにさいふを{盗|ぬす}まれました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "ぬすまれ",
+        "とられ"
+      ],
+      "slots": [
+        [
+          "るすのあいだに"
+        ],
+        [
+          "どろぼうに"
+        ],
+        [
+          "さいふを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-003",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "Passive",
+    "prompt": "Someone stepped on my foot on the train.",
+    "answers": [
+      "{電車|でんしゃ}の{中|なか}で、{足|あし}を{踏|ふ}まれました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "ふまれ"
+      ],
+      "slots": [
+        [
+          "でんしゃで",
+          "でんしゃのなかで"
+        ],
+        [
+          "あしを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-004",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "Passive",
+    "prompt": "I was praised by my teacher for my composition.",
+    "answers": [
+      "{先生|せんせい}に{作文|さくぶん}を{褒|ほ}められました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "ほめられ"
+      ],
+      "slots": [
+        [
+          "せんせいに",
+          "せんせいから"
+        ],
+        [
+          "さくぶんを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-005",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "A poster has been put up on the wall.",
+    "answers": [
+      "{壁|かべ}にポスターが{貼|は}ってあります。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "はってある",
+        "はってあり"
+      ],
+      "slots": [
+        [
+          "かべに"
+        ],
+        [
+          "ポスターが",
+          "ポスターを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-006",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "〜てある",
+    "prompt": "A letter has been placed on the desk.",
+    "answers": [
+      "{机|つくえ}の{上|うえ}に{手紙|てがみ}が{置|お}いてあります。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "おいてある",
+        "おいてあり"
+      ],
+      "slots": [
+        [
+          "つくえのうえに",
+          "つくえに"
+        ],
+        [
+          "てがみが",
+          "てがみを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-007",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "〜{間|あいだ}に",
+    "prompt": "While my parents were away, it stopped raining.",
+    "answers": [
+      "{両親|りょうしん}が{留守|るす}の{間|あいだ}に、{雨|あめ}がやみました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "あいだに"
+      ],
+      "slots": [
+        [
+          "りょうしんが",
+          "りょうしんの"
+        ],
+        [
+          "るす"
+        ],
+        [
+          "あめが"
+        ],
+        [
+          "やんだ",
+          "やみました"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-008",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "Adjective + する",
+    "prompt": "Please make the TV volume a little lower.",
+    "answers": [
+      "テレビの{音|おと}をもう{少|すこ}し{小|ちい}さくしてください。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "ちいさくして"
+      ],
+      "slots": [
+        [
+          "テレビ"
+        ],
+        [
+          "おとを"
+        ],
+        [
+          "すこし",
+          "もうちょっと"
+        ],
+        [
+          "ください"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-009",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "〜てほしい",
+    "prompt": "I want my friend to contact me every day.",
+    "answers": [
+      "{友達|ともだち}に{毎日|まいにち}{連絡|れんらく}してほしいです。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "れんらくしてほしい"
+      ],
+      "slots": [
+        [
+          "ともだちに"
+        ],
+        [
+          "まいにち"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-010",
+    "kind": "translation",
+    "lesson": 21,
+    "topic": "〜ないでほしい",
+    "prompt": "I want my parents not to give up on me.",
+    "answers": [
+      "{両親|りょうしん}に{私|わたし}のことをあきらめないでほしいです。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "あきらめないでほしい"
+      ],
+      "slots": [
+        [
+          "りょうしんに",
+          "おやに"
+        ],
+        [
+          "わたしのことを",
+          "ぼくのことを",
+          "わたしを",
+          "ぼくを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-011",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "Causative",
+    "prompt": "My mother made my younger brother wash the dishes.",
+    "answers": [
+      "{母|はは}は{弟|おとうと}に{皿|さら}を{洗|あら}わせました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "あらわせ"
+      ],
+      "slots": [
+        [
+          "ははは",
+          "おかあさんは",
+          "ははが"
+        ],
+        [
+          "おとうとに"
+        ],
+        [
+          "さらを",
+          "おさらを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-012",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "Causative",
+    "prompt": "The teacher made the students write kanji.",
+    "answers": [
+      "{先生|せんせい}は{学生|がくせい}に{漢字|かんじ}を{書|か}かせました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "かかせ"
+      ],
+      "slots": [
+        [
+          "せんせいは",
+          "せんせいが"
+        ],
+        [
+          "がくせいに"
+        ],
+        [
+          "かんじを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-013",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "Causative",
+    "prompt": "My father let me drive the car.",
+    "answers": [
+      "{父|ちち}は{私|わたし}に{車|くるま}を{運転|うんてん}させてくれました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "うんてんさせてくれ"
+      ],
+      "slots": [
+        [
+          "ちちは",
+          "おとうさんは",
+          "ちちが"
+        ],
+        [
+          "くるまを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-014",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "Causative + てもらう",
+    "prompt": "My teacher let me go home early.",
+    "answers": [
+      "{先生|せんせい}に{早|はや}く{帰|かえ}らせてもらいました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "かえらせてもら"
+      ],
+      "slots": [
+        [
+          "せんせいに"
+        ],
+        [
+          "はやく"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-015",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "Causative + てくれる",
+    "prompt": "My parents let me study abroad.",
+    "answers": [
+      "{両親|りょうしん}は{留学|りゅうがく}させてくれました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "りゅうがくさせてくれ"
+      ],
+      "slots": [
+        [
+          "りょうしんは",
+          "りょうしんが",
+          "おやは",
+          "おやが"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-016",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "〜なさい",
+    "prompt": "Do your homework before you play games..",
+    "answers": [
+      "ゲームをする{前|まえ}に{宿題|しゅくだい}をしなさい。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "しなさい"
+      ],
+      "slots": [
+        [
+          "ゲームをするまえに"
+        ],
+        [
+          "しゅくだいを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-017",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "If you hurry, you will make it in time for class.",
+    "answers": [
+      "{急|いそ}げば、クラスに{間|ま}に{合|あ}います。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "いそげば"
+      ],
+      "slots": [
+        [
+          "クラスに",
+          "じゅぎょうに"
+        ],
+        [
+          "まにあ"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-018",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "〜ば",
+    "prompt": "If you practice every day, you will get better.",
+    "answers": [
+      "{毎日|まいにち}{練習|れんしゅう}すれば、{上手|じょうず}になります。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "れんしゅうすれば"
+      ],
+      "slots": [
+        [
+          "まいにち"
+        ],
+        [
+          "じょうずになる",
+          "じょうずになります",
+          "うまくなる",
+          "うまくなります"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-019",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "〜のに",
+    "prompt": "Even though I studied every day, I failed the exam.",
+    "answers": [
+      "{毎日|まいにち}{勉強|べんきょう}したのに、{試験|しけん}に{落|お}ちました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "べんきょうしたのに",
+        "べんきょうしていたのに"
+      ],
+      "slots": [
+        [
+          "まいにち"
+        ],
+        [
+          "しけんに",
+          "テストに"
+        ],
+        [
+          "おちた",
+          "おちました",
+          "しっぱいした",
+          "しっぱいしました"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-020",
+    "kind": "translation",
+    "lesson": 22,
+    "topic": "〜のように",
+    "prompt": "I want to be able to swim like a fish.",
+    "answers": [
+      "{魚|さかな}のように{泳|およ}げるようになりたいです。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "さかなのように"
+      ],
+      "slots": [
+        [
+          "およげる"
+        ],
+        [
+          "なりたい"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-021",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "Causative-passive",
+    "prompt": "When I was a child, my parents made me learn piano.",
+    "answers": [
+      "{子供|こども}のころ、{親|おや}にピアノを{習|なら}わされました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "ならわされ",
+        "ならわせられ"
+      ],
+      "slots": [
+        [
+          "こどものころ",
+          "こどものとき",
+          "ちいさいころ"
+        ],
+        [
+          "おやに",
+          "りょうしんに"
+        ],
+        [
+          "ピアノを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-022",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "Causative-passive",
+    "prompt": "My boss made me work until late at night.",
+    "answers": [
+      "{社長|しゃちょう}に{夜|よる}{遅|おそ}くまで{働|はたら}かされました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "はたらかされ",
+        "はたらかせられ"
+      ],
+      "slots": [
+        [
+          "しゃちょうに",
+          "てんちょうに"
+        ],
+        [
+          "よるおそくまで",
+          "おそくまで"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-023",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "Causative-passive",
+    "prompt": "My mother made me eat vegetables I disliked.",
+    "answers": [
+      "{母|はは}に{嫌|きら}いな{野菜|やさい}を{食|た}べさせられました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "たべさせられ"
+      ],
+      "slots": [
+        [
+          "ははに",
+          "おかあさんに"
+        ],
+        [
+          "きらいなやさいを",
+          "すきじゃないやさいを",
+          "すきではないやさいを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-024",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "Causative-passive",
+    "prompt": "I was made to carry heavy luggage by my older brother.",
+    "answers": [
+      "{兄|あに}に{重|おも}い{荷物|にもつ}を{持|も}たされました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "もたされ",
+        "もたせられ",
+        "はこばされ",
+        "はこばせられ"
+      ],
+      "slots": [
+        [
+          "あにに",
+          "おにいさんに"
+        ],
+        [
+          "おもいにもつを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-025",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "Causative-passive",
+    "prompt": "The teacher made me translate a long sentence.",
+    "answers": [
+      "{先生|せんせい}に{長|なが}い{文|ぶん}をほんやくさせられました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "ほんやくさせられ"
+      ],
+      "slots": [
+        [
+          "せんせいに"
+        ],
+        [
+          "ながいぶんを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-026",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "Even if it rains, I will go to school.",
+    "answers": [
+      "{雨|あめ}が{降|ふ}っても、{学校|がっこう}に{行|い}きます。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "あめがふっても"
+      ],
+      "slots": [
+        [
+          "がっこうに",
+          "がっこうへ"
+        ],
+        [
+          "いく",
+          "いきます"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-027",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "〜ても",
+    "prompt": "Even if it is expensive, I will buy it if I like it.",
+    "answers": [
+      "{高|たか}くても、{気|き}に{入|い}れば{買|か}います。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "たかくても"
+      ],
+      "slots": [
+        [
+          "きにいれば",
+          "きにいったら"
+        ],
+        [
+          "かう",
+          "かいます"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-028",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "〜ことにする",
+    "prompt": "I decided to stop playing games until the exam.",
+    "answers": [
+      "{試験|しけん}までゲームをしないことにしました。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "しないことにした",
+        "しないことにしました"
+      ],
+      "slots": [
+        [
+          "しけんまで",
+          "テストまで",
+          "しけんがおわるまで"
+        ],
+        [
+          "ゲームを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-029",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "〜ことにしている",
+    "prompt": "I make it a rule to check messages before going to bed.",
+    "answers": [
+      "{寝|ね}る{前|まえ}にメッセージをチェックすることにしています。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "チェックすることにしている",
+        "チェックすることにしています"
+      ],
+      "slots": [
+        [
+          "ねるまえに"
+        ],
+        [
+          "メッセージを"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-030",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "〜まで",
+    "prompt": "I intend to stay in Japan until I graduate from university.",
+    "answers": [
+      "{大学|だいがく}を{卒業|そつぎょう}するまで、{日本|にほん}にいるつもりです。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "そつぎょうするまで"
+      ],
+      "slots": [
+        [
+          "だいがくを"
+        ],
+        [
+          "にほんに"
+        ],
+        [
+          "いるつもり",
+          "すむつもり",
+          "すんでいるつもり"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-031",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "〜までに",
+    "prompt": "Please submit your homework by tomorrow.",
+    "answers": [
+      "{明日|あした}までに{宿題|しゅくだい}を{出|だ}してください。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "あしたまでに"
+      ],
+      "slots": [
+        [
+          "しゅくだいを"
+        ],
+        [
+          "だしてください",
+          "ていしゅつしてください"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-032",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "〜{方|かた}",
+    "prompt": "Could you teach me how to use this app?",
+    "answers": [
+      "このアプリの{使|つか}い{方|かた}を{教|おし}えてくれませんか。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "つかいかた"
+      ],
+      "slots": [
+        [
+          "このアプリの",
+          "アプリの"
+        ],
+        [
+          "おしえて"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-033",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "〜{方|かた}",
+    "prompt": "I do not know how to read this kanji.",
+    "answers": [
+      "この{漢字|かんじ}の{読|よ}み{方|かた}が{分|わ}かりません。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "よみかた"
+      ],
+      "slots": [
+        [
+          "このかんじの"
+        ],
+        [
+          "わからない",
+          "わかりません"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "translation-034",
+    "kind": "translation",
+    "lesson": 23,
+    "topic": "〜ことにしている",
+    "prompt": "I make it a rule to contact my parents every Sunday.",
+    "answers": [
+      "{毎週|まいしゅう}{日曜日|にちようび}に{両親|りょうしん}に{連絡|れんらく}することにしています。"
+    ],
+    "explanation": "Compare the meaning, target grammar, particles and tense with the model answer.",
+    "rubric": {
+      "grammar": [
+        "れんらくすることにしている",
+        "れんらくすることにしています"
+      ],
+      "slots": [
+        [
+          "まいしゅうにちようび",
+          "まいにちようび"
+        ],
+        [
+          "りょうしんに",
+          "おやに"
+        ]
+      ]
+    },
+    "points": 3
+  },
+  {
+    "id": "particle-101",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "Placement",
+    "prompt": "このポスター___ドア___{貼|は}ってください。",
+    "answers": [
+      "を",
+      "に"
+    ],
+    "explanation": "Mark the object with を and the surface with に.",
+    "blankAnswers": [
+      [
+        "を"
+      ],
+      [
+        "に"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-102",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "Comparison",
+    "prompt": "{母|はは}は{私|わたし}___{弟|おとうと}___{比|くら}べて、よく{私|わたし}の{文句|もんく}を{言|い}う。",
+    "answers": [
+      "と",
+      "を"
+    ],
+    "explanation": "The two compared people take と and を, in either order. The pair must contain one of each.",
+    "blankAnswers": [
+      [
+        "と",
+        "を"
+      ],
+      [
+        "を",
+        "と"
+      ]
+    ],
+    "points": 2,
+    "answerPairs": [
+      [
+        "と",
+        "を"
+      ],
+      [
+        "を",
+        "と"
+      ]
+    ]
+  },
+  {
+    "id": "particle-103",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "Passive",
+    "prompt": "{昨日|きのう}、どろぼう___さいふ___{盗|ぬす}まれた。",
+    "answers": [
+      "に",
+      "を"
+    ],
+    "explanation": "Mark the passive agent with に and the stolen object with を.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-104",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "Placement",
+    "prompt": "{会議|かいぎ}のために、{机|つくえ}の{上|うえ}___{書類|しょるい}___{置|お}いてください。",
+    "answers": [
+      "に",
+      "を"
+    ],
+    "explanation": "Mark the location with に and the object with を.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-105",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "Passive",
+    "prompt": "{電車|でんしゃ}___{知|し}らない{人|ひと}に{足|あし}___{踏|ふ}まれた。",
+    "answers": [
+      "で",
+      "を"
+    ],
+    "explanation": "Mark the place of the event with で and the affected object with を.",
+    "blankAnswers": [
+      [
+        "で"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-106",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てある",
+    "prompt": "{部屋|へや}のドア___{名前|なまえ}___{書|か}いてあります。",
+    "answers": [
+      "に",
+      "が"
+    ],
+    "explanation": "Mark the surface with に; が or を can be used for the prepared object.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "が",
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-107",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "てほしい",
+    "prompt": "{弟|おとうと}___{部屋|へや}___もっときれいにしてほしい。",
+    "answers": [
+      "に",
+      "を"
+    ],
+    "explanation": "The requested actor takes に and the affected object takes を.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-108",
+    "kind": "particle",
+    "lesson": 21,
+    "topic": "Passive",
+    "prompt": "{公園|こうえん}___{蚊|か}___{刺|さ}されてしまった。",
+    "answers": [
+      "で",
+      "に"
+    ],
+    "explanation": "The location takes で; the passive agent takes に.",
+    "blankAnswers": [
+      [
+        "で"
+      ],
+      [
+        "に"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-109",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "Causative",
+    "prompt": "{先生|せんせい}は{学生|がくせい}___{長|なが}い{文|ぶん}___{書|か}かせた。",
+    "answers": [
+      "に",
+      "を"
+    ],
+    "explanation": "A transitive causative marks the causee with に and object with を.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-110",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "Translation",
+    "prompt": "この{手紙|てがみ}___{日本語|にほんご}___ほんやくしてください。",
+    "answers": [
+      "を",
+      "に"
+    ],
+    "explanation": "The source object takes を; the target language takes に.",
+    "blankAnswers": [
+      [
+        "を"
+      ],
+      [
+        "に"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-111",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "Causative",
+    "prompt": "{母|はは}は{妹|いもうと}___{野菜|やさい}___{食|た}べさせた。",
+    "answers": [
+      "に",
+      "を"
+    ],
+    "explanation": "The causee takes に; the food takes を.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-112",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "Causative + てもらう",
+    "prompt": "{先生|せんせい}___{授業|じゅぎょう}___{早|はや}く{帰|かえ}らせてもらった。",
+    "answers": [
+      "に",
+      "から"
+    ],
+    "explanation": "The person granting permission takes に; the starting point takes から.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "から"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-113",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "Causative",
+    "prompt": "{親|おや}は{子供|こども}___ピアノ___{習|なら}わせた。",
+    "answers": [
+      "に",
+      "を"
+    ],
+    "explanation": "A transitive causative marks the causee with に and the object with を.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-114",
+    "kind": "particle",
+    "lesson": 22,
+    "topic": "Conditional",
+    "prompt": "{駅|えき}___タクシー___{乗|の}れば、{間|ま}に{合|あ}うかもしれない。",
+    "answers": [
+      "で",
+      "に"
+    ],
+    "explanation": "The place of boarding takes で; the vehicle takes に.",
+    "blankAnswers": [
+      [
+        "で"
+      ],
+      [
+        "に"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-115",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "Causative-passive",
+    "prompt": "{子供|こども}のころ、{父|ちち}___{車|くるま}___{洗|あら}わされた。",
+    "answers": [
+      "に",
+      "を"
+    ],
+    "explanation": "The person forcing the action takes に; the object takes を.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-116",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "Care",
+    "prompt": "{両親|りょうしん}が{留守|るす}の{間|あいだ}、ねこ___{世話|せわ}___した。",
+    "answers": [
+      "の",
+      "を"
+    ],
+    "explanation": "The dependent noun takes の; the object of する takes を.",
+    "blankAnswers": [
+      [
+        "の"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-117",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "Comparison and preference",
+    "prompt": "{妹|いもうと}___{違|ちが}って、{私|わたし}は{今|いま}の{家|いえ}___{気|き}に{入|い}っている。",
+    "answers": [
+      "と",
+      "が"
+    ],
+    "explanation": "The comparison takes と; either が or を may mark the thing liked.",
+    "blankAnswers": [
+      [
+        "と"
+      ],
+      [
+        "が",
+        "を"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-118",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "Causative-passive",
+    "prompt": "バイト___{店長|てんちょう}___{夜|よる}{遅|おそ}くまで{働|はたら}かされた。",
+    "answers": [
+      "で",
+      "に"
+    ],
+    "explanation": "The work setting takes で and the coercing agent takes に.",
+    "blankAnswers": [
+      [
+        "で"
+      ],
+      [
+        "に"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-119",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "Notice",
+    "prompt": "かばん___ないこと___{気|き}がついた。",
+    "answers": [
+      "が",
+      "に"
+    ],
+    "explanation": "The missing thing takes が and what you notice takes に.",
+    "blankAnswers": [
+      [
+        "が"
+      ],
+      [
+        "に"
+      ]
+    ],
+    "points": 2
+  },
+  {
+    "id": "particle-120",
+    "kind": "particle",
+    "lesson": 23,
+    "topic": "Causative-passive",
+    "prompt": "{兄|あに}___{重|おも}い{荷物|にもつ}___{持|も}たされた。",
+    "answers": [
+      "に",
+      "を"
+    ],
+    "explanation": "The coercing agent takes に and the carried object takes を.",
+    "blankAnswers": [
+      [
+        "に"
+      ],
+      [
+        "を"
+      ]
+    ],
+    "points": 2
+  }
+]
