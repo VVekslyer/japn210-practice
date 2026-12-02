@@ -62,7 +62,6 @@ function renderAll(){
     }else{
       const list=el('ol','items');group.forEach((ref,j)=>{
         const q=byId.get(ref.id);const li=el('li','item');const label=`Question ${i+1}, item ${j+1}`;
-        if(q.base){const hint=el('span','form-hint');hint.append(document.createTextNode('Grammar: '));ruby(hint,q.topic);li.append(hint);}
         const sentence=el('span','sentence');sentence.lang='ja';const parts=q.prompt.split('___');parts.forEach((part,k)=>{if(k)sentence.append(q.options?makeDropdown(q,ref,label,disabled):textInput(q,`${label}${q.blankAnswers?`, blank ${k}`:''}`,disabled,k-1));ruby(sentence,part);});
         if(q.base){const base=el('span','base');ruby(base,`　（${q.base}）`);sentence.append(base);}li.append(sentence);if(disabled)li.append(renderReview(q,score.results[q.id]));list.append(li);
       });body.append(list);
